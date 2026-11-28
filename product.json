@@ -1,0 +1,7 @@
+{
+    "name": "Laptop",
+    "price": 3500,
+    "quantity": 2,
+    "available": true,
+    "manufacturer": "Lenovo"
+}

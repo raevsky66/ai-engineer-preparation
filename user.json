@@ -1,0 +1,16 @@
+{
+    "user": {
+        "name": "Dmitry",
+        "age": 44
+    },
+    "orders": [
+        {
+            "product": "Laptop",
+            "price": 3500
+        },
+        {
+            "product": "Monitor",
+            "price": 1200
+        }
+    ]
+}
