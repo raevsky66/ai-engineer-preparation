@@ -45,9 +45,27 @@ print(prices.mean())
 print(prices.max()) 
 
 sales = np.array([
-    [100, 150, 200],
-    [80, 120, 160]
-])
+    [10, 20, 30],
+    [15, 25, 35]
+], dtype=float)
 
 print(sales.sum(axis=0))
 print(sales.sum(axis=1))
+
+print(f"Common sales: {sales.sum()}")
+print(f"Продажи по каждому магазину: {sales.sum(axis=1)}")
+print(f"Продажи по каждому товару: {sales.sum(axis=0)}")
+print(f"Все значения больше 20: {sales[sales > 20]}")
+sales[1] = sales[1]*1.1
+print(sales)
+
+data = np.array([
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+])
+
+print(data[:, 1])
+print(data[1, :])
+print(data[:2, :])
+print(data[:, 0:2])

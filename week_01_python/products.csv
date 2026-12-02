@@ -1,0 +1,6 @@
+product , category   , price, quantity
+Laptop  , Electronics,  3500,        2
+Monitor , Electronics,  1200,        5
+Keyboard, Accessories,   250,       10
+Mouse   , Accessories,   100,       20
+Tablet  , Electronics,      ,        3
