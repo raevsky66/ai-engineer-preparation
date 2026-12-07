@@ -2,6 +2,9 @@ import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score
+from sklearn.metrics import confusion_matrix
+from sklearn.metrics import precision_score, recall_score
+from sklearn.metrics import f1_score
 
 
 # Часы подготовки
@@ -33,6 +36,35 @@ model_test.fit(X_train, y_train)
 
 predictions = model_test.predict(X_test)
 
+# print("Фактические результаты:", y_test)
+# print("Предсказания модели:", predictions)
+# print("Accuracy:", accuracy_score(y_test, predictions))
+
+# print(X_train, y_train)
+# print("-----")
+# print(X_test, y_test)
+
+
+# print(confusion_matrix(y_test, predictions))
+
+probabilities = model_test.predict_proba(X_test)
+
+print(probabilities)
+
+threshold = 0.3
+
+predictions_new = (probabilities[:, 1] >= threshold).astype(int)
+
 print("Фактические результаты:", y_test)
-print("Предсказания модели:", predictions)
-print("Accuracy:", accuracy_score(y_test, predictions))
+print("Старые предсказания:", predictions)
+print("Новые предсказания:", predictions_new)
+
+print("Precision:", precision_score(y_test, predictions_new))
+print("Recall:", recall_score(y_test, predictions_new))
+
+#для 0.5
+print("Precision:", precision_score(y_test, predictions))
+print("Recall:", recall_score(y_test, predictions))
+
+print("F1 при пороге 0.3:", f1_score(y_test, predictions_new))
+print("F1 при пороге 0.5:", f1_score(y_test, predictions))
