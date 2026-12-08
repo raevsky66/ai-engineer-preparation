@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def predict(x,w,b):
     return x*w + b 
 

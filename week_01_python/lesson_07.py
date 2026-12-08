@@ -2,8 +2,9 @@ import requests
 
 url = "https://jsonplaceholder.typicode.com/todos/1"
 
-response = requests.get(url,timeout=0.1)
+
 try:
+    response = requests.get(url,timeout=1)
     response.raise_for_status()
 except requests.HTTPError as e:
     print (f"http error: {e.response.status_code}")  
