@@ -1,0 +1,452 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+span.EmailStyle21
+	{mso-style-type:personal-reply;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple" style="word-wrap:break-word">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;mso-fareast-language:EN-US">Да, все верно.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<div>
+<div style="border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p class="MsoNormal"><b><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif">From:</span></b><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif"> Поляков Антон Сергеевич &lt;a.polyakov@best-holding.com&gt;
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:50 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;; Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;lenkovya@gmail.com&gt;<br>
+<b>Subject:</b> RE: вопрос возвратов ОЖК<o:p></o:p></span></p>
+</div>
+</div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1F497D">Я так понял, там больше про возвраты с продкомпании. Насчет возвратов с ежк, можно просто со сканировать коды коробок и код киту.Им отравить, пусть сами с агрегируют<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1F497D"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1F497D"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,sans-serif">From:</span></b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,sans-serif"> Раевский Дмитрий Вениаминович
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:48 PM<br>
+<b>To:</b> Попов Артемий Александрович<br>
+<b>Cc:</b> Поляков Антон Сергеевич; Ленков ЮА(Дом)<br>
+<b>Subject:</b> RE: вопрос возвратов ОЖК<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div>
+<div>
+<p class="MsoNormal">Надо обсудить с ежк процесс, пока нет возможности просто передавать на агрегацию, только в составе отгрузки.&nbsp; А своими кодами мы не можем агрегировать короба ежк?&nbsp;<o:p></o:p></p>
+<div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div>
+<p class="MsoNormal">10 дек. 2026 г. 14:19 пользователь Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com">ar.popov@best-holding.com</a>&gt; написал:<o:p></o:p></p>
+<div>
+<div>
+<p>Добрый день!<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Я считаю, что на текущий момент – это единственный реально рабочий способ «<b><i><u>если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</u></i></b>».<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Если никто не возражает, то предлагаю сделать именно так, пока не будет придуман другой более простой способ, поскольку эти зависшие короба лежат давно и у них потихоньку истекает срок годности.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<div>
+<div style="border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p><b>From:</b> Поляков Антон Сергеевич &lt;<a href="mailto:a.polyakov@best-holding.com">a.polyakov@best-holding.com</a>&gt;
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:10 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;<a href="mailto:d.raevskiy@best-holding.com">d.raevskiy@best-holding.com</a>&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;<a href="mailto:lenkovya@gmail.com">lenkovya@gmail.com</a>&gt;; Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com">ar.popov@best-holding.com</a>&gt;<br>
+<b>Subject:</b> вопрос возвратов ОЖК<o:p></o:p></p>
+</div>
+</div>
+<p>&nbsp;<o:p></o:p></p>
+<p>Добрый день.<o:p></o:p></p>
+<p>Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Я так понял, что в основной своей массе это товар Продкомпании.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>А уже целым/нецелым поддоном проведем возврат на ожк?<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).<o:p></o:p></p>
+<p>Продкомпанию мы можем сами в ерп агрегировать<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>С уважением,&nbsp;<o:p></o:p></p>
+<p>Поляков Антон Сергеевич.<o:p></o:p></p>
+<p>Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;<o:p></o:p></p>
+<p>8-992-200-64-08<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+</div>
+</div>
+</div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996534.434597
+
+--- emails, запись 6 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF4AAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+Re: вопрос возвратов ОЖК
+sender:
+lenkovya@gmail.com
+recipients:
+ar.popov@best-holding.com
+message_date:
+1796972112.0
+body:
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+</head>
+<body>
+<div dir="auto">
+<div>Артемий, кто у вас это будет делать?</div>
+<div><br>
+</div>
+<div data-smartmail="gmail_signature">
+<div dir="ltr">
+<div dir="ltr">
+<div>С уважением,&nbsp;</div>
+<div>Ленков Юрий Анатольевич.</div>
+<div>Начальник ОМТС завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;</div>
+<div><img src="https://mail.google.com/mail/u/0?ui=2&amp;ik=ed464a7738&amp;attid=0.1&amp;permmsgid=msg-f:1705157974673452200&amp;th=17a9f024c655eca8&amp;view=fimg&amp;sz=s0-l75-ft&amp;attbid=ANGjdJ_fK1MGqQIwYC-5FHV_CYijhzs4t4vv4IkNA1O3REBS8Jj1cmzYnaj6n3LeKVlLNkbTAZ2rS74E2-gvScq9HhqPHHNu7_LKxthaPG-polvhMi3KXSwHJOpnaPc&amp;disp=emb" alt="cid:image001.png@01D77739.52975690" width="96" height="76"></div>
+<div>&#43;7 9090 222 325<br>
+</div>
+<div><br>
+</div>
+<div></div>
+<div><i><font face="verdana, sans-serif" color="#9900ff"><b>Кто воду чистую пьёт, тот умом и мыслями чист...&nbsp;</b></font></i><br>
+</div>
+<div><i><b><font face="verdana, sans-serif"><font color="#9900ff">Один клик до чистого ума и мыслей</font><font color="#0000ff">&nbsp;</font></font></b><font color="#0000ff">-
+</font><font size="4" color="#ff0000"><b>V</b></font></i><i><b><a href="https://chistogorie.com/" target="_blank"><font size="4"><font color="#ff0000">О</font><font color="#9fc5e8">ДА</font><font color="#0000ff">
+</font><font color="#ff0000">Z</font><font color="#6fa8dc">ДЕСЬ</font></font></a><font color="#0000ff"><font size="4">&nbsp; &nbsp;
+</font>&nbsp;</font></b></i></div>
+</div>
+</div>
+</div>
+</div>
+<br>
+<div class="gmail_quote gmail_quote_container">
+<div dir="ltr" class="gmail_attr">пт, 11 дек. 2026 г., 11:49 Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com">ar.popov@best-holding.com</a>&gt;:<br>
+</div>
+<blockquote class="gmail_quote" style="margin:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex">
+<div lang="RU" link="blue" vlink="purple" style="word-wrap:break-word">
+<div class="m_4658110315321721423WordSection1">
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif">Да, все верно.<u></u><u></u></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif"><u></u>&nbsp;<u></u></span></p>
+<div>
+<div style="border:none;border-top:solid #e1e1e1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p class="MsoNormal"><b><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif">From:</span></b><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif"> Поляков Антон Сергеевич &lt;<a href="mailto:a.polyakov@best-holding.com" target="_blank" rel="noreferrer">a.polyakov@best-holding.com</a>&gt;
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:50 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;<a href="mailto:d.raevskiy@best-holding.com" target="_blank" rel="noreferrer">d.raevskiy@best-holding.com</a>&gt;; Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com" target="_blank" rel="noreferrer">ar.popov@best-holding.com</a>&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;<a href="mailto:lenkovya@gmail.com" target="_blank" rel="noreferrer">lenkovya@gmail.com</a>&gt;<br>
+<b>Subject:</b> RE: вопрос возвратов ОЖК<u></u><u></u></span></p>
+</div>
+</div>
+<p class="MsoNormal"><u></u>&nbsp;<u></u></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1f497d">Я так понял, там больше про возвраты с продкомпании. Насчет возвратов с ежк, можно просто со сканировать коды коробок и код киту.Им отравить, пусть сами с агрегируют<u></u><u></u></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1f497d"><u></u>&nbsp;<u></u></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,sans-serif;color:#1f497d"><u></u>&nbsp;<u></u></span></p>
+<p class="MsoNormal"><b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,sans-serif">From:</span></b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,sans-serif"> Раевский Дмитрий Вениаминович
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:48 PM<br>
+<b>To:</b> Попов Артемий Александрович<br>
+<b>Cc:</b> Поляков Антон Сергеевич; Ленков ЮА(Дом)<br>
+<b>Subject:</b> RE: вопрос возвратов ОЖК<u></u><u></u></span></p>
+<p class="MsoNormal"><u></u>&nbsp;<u></u></p>
+<div>
+<div>
+<p class="MsoNormal">Надо обсудить с ежк процесс, пока нет возможности просто передавать на агрегацию, только в составе отгрузки.&nbsp; А своими кодами мы не можем агрегировать короба ежк?&nbsp;<u></u><u></u></p>
+<div>
+<p class="MsoNormal"><u></u>&nbsp;<u></u></p>
+<div>
+<p class="MsoNormal">10 дек. 2026 г. 14:19 пользователь Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com" target="_blank" rel="noreferrer">ar.popov@best-holding.com</a>&gt; написал:<u></u><u></u></p>
+<div>
+<div>
+<p>Добрый день!<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>Я считаю, что на текущий момент – это единственный реально рабочий способ «<b><i><u>если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</u></i></b>».<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>Если никто не возражает, то предлагаю сделать именно так, пока не будет придуман другой более простой способ, поскольку эти зависшие короба лежат давно и у них потихоньку истекает срок годности.<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<div>
+<div style="border:none;border-top:solid #e1e1e1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p><b>From:</b> Поляков Антон Сергеевич &lt;<a href="mailto:a.polyakov@best-holding.com" target="_blank" rel="noreferrer">a.polyakov@best-holding.com</a>&gt;
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:10 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;<a href="mailto:d.raevskiy@best-holding.com" target="_blank" rel="noreferrer">d.raevskiy@best-holding.com</a>&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;<a href="mailto:lenkovya@gmail.com" target="_blank" rel="noreferrer">lenkovya@gmail.com</a>&gt;; Попов Артемий Александрович &lt;<a href="mailto:ar.popov@best-holding.com" target="_blank" rel="noreferrer">ar.popov@best-holding.com</a>&gt;<br>
+<b>Subject:</b> вопрос возвратов ОЖК<u></u><u></u></p>
+</div>
+</div>
+<p>&nbsp;<u></u><u></u></p>
+<p>Добрый день.<u></u><u></u></p>
+<p>Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>Я так понял, что в основной своей массе это товар Продкомпании.<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>А уже целым/нецелым поддоном проведем возврат на ожк?<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).<u></u><u></u></p>
+<p>Продкомпанию мы можем сами в ерп агрегировать<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+<p>С уважением,&nbsp;<u></u><u></u></p>
+<p>Поляков Антон Сергеевич.<u></u><u></u></p>
+<p>Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;<u></u><u></u></p>
+<p>8-992-200-64-08<u></u><u></u></p>
+<p>&nbsp;<u></u><u></u></p>
+</div>
+</div>
+</div>
+<p class="MsoNormal"><u></u>&nbsp;<u></u></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</blockquote>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996534.424989
+
+ТАБЛИЦА conversation_analysis: найдено записей 1
+
+--- conversation_analysis, запись 1 ---
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+latest_message_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF4AAA=
+latest_message_date:
+1796972112.0
+analysis_status:
+pending
+analysis_error:
+
+analyzed_at:
+
+created_at:
+1796945816.773109
+updated_at:
+1796994125.435591
+analyzed_prompt_version:
+3
+
+ТАБЛИЦА conversation_tasks: найдено записей 4
+
+--- conversation_tasks, запись 1 ---
+id:
+3
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+task_fingerprint:
+93e42e78350da2bf052ccc455dc4e60c83ade96a14c8e9fff49ceadd72b8dde7
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+task_title:
+Согласовать схему агрегации возвратов продукции ОЖК под новые коды КИТУ
+summary:
+Антон Поляков и Артур Попов предложили решение проблемы покоробочного возврата на ОЖК через агрегацию коробок Продкомпании в ERP под новые коды КИТУ и передачу отсканированных кодов ЕЖК. После разъяснения Полякова по процессу для ЕЖК требуется согласовать предложенный порядок действий.
+action_type:
+согласовать
+priority:
+normal
+deadline:
+
+status:
+needs_review
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796914140.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796946602.705508
+updated_at:
+1796948261.313985
+task_kind:
+awaiting_response
+
+--- conversation_tasks, запись 2 ---
+id:
+12
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+task_fingerprint:
+58e7e72b1ffe99669025ca3c99a8744e0974112dd6b2e7febf075ebe26791c1e
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+task_title:
+Обсудить с ЕЖК процесс агрегации коробок
+summary:
+Дмитрий должен обсудить с ЕЖК процесс агрегации коробок, принадлежащих продкомпании, для решения проблемы с возвратом. Это необходимо для определения технических и организационных шагов, которые позволят агрегировать коробки под новые коды перед возвратом.
+action_type:
+согласовать
+priority:
+high
+deadline:
+1796947140.0
+status:
+new
+responsible:
+d.raevskiy@best-holding.com
+source_message_date:
+1796914080.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796948261.313985
+updated_at:
+1796948261.313985
+task_kind:
+explicit
+
+--- conversation_tasks, запись 3 ---
+id:
+13
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+task_fingerprint:
+946a6852ff9384bb510ef833a0a2530dba921168ed89ee8f070d2e990c2274d4
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+task_title:
+Проверить возможность агрегации коробок ЕЖК
+summary:
+Дмитрий должен проверить, возможно ли агрегировать коробки ЕЖК с использованием своих кодов, как предложено в письме от Полякова. Это важно для определения технических ограничений и возможностей системы.
+action_type:
+проверить
+priority:
+high
+deadline:
+
+status:
+new
+responsible:
+d.raevskiy@best-holding.com
+source_message_date:
+1796914080.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796948261.313985
+updated_at:
+1796948261.313985
+task_kind:
+implied
+
+--- conversation_tasks, запись 4 ---
+id:
+14
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+task_fingerprint:
+d3070a176aa59b008dbc31f67049d56d868f5a533fb00db1b191ecc2200e9815
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+task_title:
+Согласовать методику агрегации коробок
+summary:
+Дмитрий должен согласовать методику агрегации коробок с ЕЖК и продкомпанией, чтобы обеспечить согласованность процессов и избежать ошибок при возврате товара.
+action_type:
+согласовать
+priority:
+high
+deadline:
+1796947140.0
+status:
+new
+responsible:
+d.raevskiy@best-holding.com
+source_message_date:
+1796914080.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796948261.313985
+updated_at:
+1796948261.313985
+task_kind:
+explicit

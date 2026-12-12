@@ -1,0 +1,2095 @@
+ДИАГНОСТИКА ПОЧТОВОГО ПОМОЩНИКА
+Дата запуска: 2026-12-11 15:57:41.053694
+База данных: c:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant.db
+
+
+ТАБЛИЦЫ В БАЗЕ:
+- analysis_results
+- conversation_analysis
+- conversation_tasks
+- emails
+- sqlite_sequence
+- sync_state
+- tasks
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: analysis_results
+================================================================================
+id | type=INTEGER | notnull=0 | default=None | pk=1
+conversation_key | type=TEXT | notnull=1 | default=None | pk=0
+prompt_version | type=INTEGER | notnull=1 | default=None | pk=0
+model | type=TEXT | notnull=1 | default=None | pk=0
+response_json | type=TEXT | notnull=0 | default=None | pk=0
+tasks_found | type=INTEGER | notnull=1 | default=0 | pk=0
+created_at | type=REAL | notnull=1 | default=None | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: conversation_analysis
+================================================================================
+conversation_key | type=TEXT | notnull=0 | default=None | pk=1
+conversation_id | type=TEXT | notnull=0 | default=None | pk=0
+subject | type=TEXT | notnull=0 | default=None | pk=0
+latest_message_id | type=TEXT | notnull=0 | default=None | pk=0
+latest_message_date | type=REAL | notnull=0 | default=None | pk=0
+analysis_status | type=TEXT | notnull=1 | default='pending' | pk=0
+analysis_error | type=TEXT | notnull=0 | default=None | pk=0
+analyzed_at | type=REAL | notnull=0 | default=None | pk=0
+created_at | type=REAL | notnull=1 | default=None | pk=0
+updated_at | type=REAL | notnull=1 | default=None | pk=0
+analyzed_prompt_version | type=INTEGER | notnull=1 | default=0 | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: conversation_tasks
+================================================================================
+id | type=INTEGER | notnull=0 | default=None | pk=1
+conversation_key | type=TEXT | notnull=1 | default=None | pk=0
+task_fingerprint | type=TEXT | notnull=1 | default=None | pk=0
+conversation_id | type=TEXT | notnull=0 | default=None | pk=0
+subject | type=TEXT | notnull=0 | default=None | pk=0
+task_title | type=TEXT | notnull=0 | default=None | pk=0
+summary | type=TEXT | notnull=0 | default=None | pk=0
+action_type | type=TEXT | notnull=0 | default=None | pk=0
+priority | type=TEXT | notnull=0 | default=None | pk=0
+deadline | type=REAL | notnull=0 | default=None | pk=0
+status | type=TEXT | notnull=1 | default='new' | pk=0
+responsible | type=TEXT | notnull=0 | default=None | pk=0
+source_message_date | type=REAL | notnull=0 | default=None | pk=0
+analysis_status | type=TEXT | notnull=1 | default='completed' | pk=0
+analysis_error | type=TEXT | notnull=0 | default=None | pk=0
+created_at | type=REAL | notnull=1 | default=None | pk=0
+updated_at | type=REAL | notnull=1 | default=None | pk=0
+task_kind | type=TEXT | notnull=1 | default='explicit' | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: emails
+================================================================================
+direction | type=TEXT | notnull=1 | default=None | pk=1
+item_id | type=TEXT | notnull=1 | default=None | pk=2
+folder_id | type=TEXT | notnull=1 | default=None | pk=3
+folder_name | type=TEXT | notnull=0 | default=None | pk=0
+conversation_id | type=TEXT | notnull=0 | default=None | pk=0
+subject | type=TEXT | notnull=0 | default=None | pk=0
+sender | type=TEXT | notnull=0 | default=None | pk=0
+recipients | type=TEXT | notnull=0 | default=None | pk=0
+message_date | type=REAL | notnull=0 | default=None | pk=0
+body | type=TEXT | notnull=0 | default=None | pk=0
+saved_at | type=REAL | notnull=1 | default=None | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: sqlite_sequence
+================================================================================
+name | type= | notnull=0 | default=None | pk=0
+seq | type= | notnull=0 | default=None | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: sync_state
+================================================================================
+direction | type=TEXT | notnull=1 | default=None | pk=1
+folder_id | type=TEXT | notnull=1 | default=None | pk=2
+folder_name | type=TEXT | notnull=0 | default=None | pk=0
+last_successful_sync | type=REAL | notnull=1 | default=None | pk=0
+
+
+================================================================================
+СТРУКТУРА ТАБЛИЦЫ: tasks
+================================================================================
+id | type=INTEGER | notnull=0 | default=None | pk=1
+conversation_key | type=TEXT | notnull=1 | default=None | pk=0
+conversation_id | type=TEXT | notnull=0 | default=None | pk=0
+subject | type=TEXT | notnull=0 | default=None | pk=0
+summary | type=TEXT | notnull=0 | default=None | pk=0
+action_type | type=TEXT | notnull=0 | default=None | pk=0
+priority | type=TEXT | notnull=0 | default=None | pk=0
+deadline | type=REAL | notnull=0 | default=None | pk=0
+status | type=TEXT | notnull=1 | default='new' | pk=0
+responsible | type=TEXT | notnull=0 | default=None | pk=0
+source_message_date | type=REAL | notnull=0 | default=None | pk=0
+analysis_status | type=TEXT | notnull=1 | default='pending' | pk=0
+analysis_error | type=TEXT | notnull=0 | default=None | pk=0
+created_at | type=REAL | notnull=1 | default=None | pk=0
+updated_at | type=REAL | notnull=1 | default=None | pk=0
+
+
+################################################################################
+ПОИСК ТЕМЫ: пролонгация договора с Солво
+################################################################################
+Совпадений: 3
+
+ТАБЛИЦА emails: найдено записей 3
+
+--- emails, запись 1 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AABS1A++RXelQrDX2HrzHk/WAbwS/86jAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+пролонгация договора с Солво
+sender:
+d.raevskiy@best-holding.com
+recipients:
+ar.popov@best-holding.com; a.popov@best-holding.com
+message_date:
+1796739151.0
+body:
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:11.0pt;
+	font-family:"Aptos",serif;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+span.EmailStyle17
+	{mso-style-type:personal-compose;
+	font-family:"Aptos",serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:11.0pt;
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="#467886" vlink="#96607D" style="word-wrap:break-word">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Добрый день, коллеги!<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Предлагаю пролонгировать договор с
+</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU">sla</span><span style="mso-ligatures:none;mso-fareast-language:RU"> 1</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU"><o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">При необходимости доработок, всегда можем заключить ДС.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Прошу согласовать.<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">С уважением,<br>
+<b>Дмитрий Раевский</b><br>
+Руководитель АСУ<br>
+Группа компаний «Бест»<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-343-253-66-06<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> Внутр. 5410<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📱</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-905-802-41-09<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796944533.458102
+
+--- emails, запись 2 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AABS1A++RXelQrDX2HrzHk/WAbwS/87BAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+FW: пролонгация договора с Солво
+sender:
+d.raevskiy@best-holding.com
+recipients:
+ar.popov@best-holding.com; a.popov@best-holding.com
+message_date:
+1796941575.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Aptos;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:11.0pt;
+	font-family:"Aptos",serif;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="#467886" vlink="#96607D" style="word-wrap:break-word">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Добрый день, коллеги!<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Предлагаю пролонгировать договор с
+</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU">sla</span><span style="mso-ligatures:none;mso-fareast-language:RU"> 1</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU"><o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">При необходимости доработок, всегда можем заключить ДС.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Прошу согласовать.<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">С уважением,<br>
+<b>Дмитрий Раевский</b><br>
+Руководитель АСУ<br>
+Группа компаний «Бест»<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-343-253-66-06<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> Внутр. 5410<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU">📱</span><span style="font-family:&quot;Calibri&quot;,sans-serif;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-905-802-41-09<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996540.92736
+
+--- emails, запись 3 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF+AAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+RE: пролонгация договора с Солво
+sender:
+a.popov@best-holding.com
+recipients:
+d.raevskiy@best-holding.com; ar.popov@best-holding.com
+message_date:
+1796985484.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 14 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:Aptos;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:Aptos;
+	mso-ligatures:standardcontextual;
+	mso-fareast-language:EN-US;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:#467886;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-priority:99;
+	color:#96607D;
+	text-decoration:underline;}
+span.EmailStyle17
+	{mso-style-type:personal-reply;
+	font-family:"Calibri","sans-serif";
+	color:#1F497D;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="#467886" vlink="#96607D">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;color:#1F497D">Согласен, давайте подписывать<o:p></o:p></span></p>
+<p class="MsoNormal"><a name="_MailEndCompose"><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;color:#1F497D"><o:p>&nbsp;</o:p></span></a></p>
+<div>
+<div style="border:none;border-top:solid #B5C4DF 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p class="MsoNormal"><b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">From:</span></b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">
+ Раевский Дмитрий Вениаминович <br>
+<b>Sent:</b> Friday, December 11, 2026 3:26 AM<br>
+<b>To:</b> Попов Артемий Александрович; Попов Александр Артемьевич<br>
+<b>Subject:</b> FW: пролонгация договора с Солво<o:p></o:p></span></p>
+</div>
+</div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Добрый день, коллеги!<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Предлагаю пролонгировать договор с
+</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU">sla</span><span style="mso-ligatures:none;mso-fareast-language:RU"> 1</span><span lang="EN-US" style="mso-ligatures:none;mso-fareast-language:RU"><o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">При необходимости доработок, всегда можем заключить ДС.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="mso-ligatures:none;mso-fareast-language:RU">Прошу согласовать.<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">С уважением,<br>
+<b>Дмитрий Раевский</b><br>
+Руководитель АСУ<br>
+Группа компаний «Бест»<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-343-253-66-06<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">📞</span><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU"> Внутр. 5410<br>
+</span><span style="font-family:&quot;Segoe UI Emoji&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU">📱</span><span style="font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;mso-ligatures:none;mso-fareast-language:RU"> &#43;7-905-802-41-09<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996534.364313
+
+ТАБЛИЦА conversation_analysis: найдено записей 1
+
+--- conversation_analysis, запись 1 ---
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+RE: пролонгация договора с Солво
+latest_message_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF+AAA=
+latest_message_date:
+1796985484.0
+analysis_status:
+completed
+analysis_error:
+
+analyzed_at:
+1796996711.53419
+created_at:
+1796945816.543547
+updated_at:
+1796996711.53419
+analyzed_prompt_version:
+5
+
+ТАБЛИЦА conversation_tasks: найдено записей 4
+
+--- conversation_tasks, запись 1 ---
+id:
+7
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+task_fingerprint:
+ec2f98c8ea049b58c39e621e8ac7bb0e76bf8a2779dca330617aa140dbec1030
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+FW: пролонгация договора с Солво
+task_title:
+Согласовать пролонгацию договора с Солво
+summary:
+Дмитрий Раевский запросил согласование пролонгации договора с Солво, упомянув SLA 1 и возможность заключения ДС при необходимости доработок. Задача требует согласования со стороны коллег.
+action_type:
+согласовать
+priority:
+high
+deadline:
+
+status:
+needs_review
+responsible:
+
+source_message_date:
+1796746320.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796948182.792981
+updated_at:
+1796995835.464844
+task_kind:
+explicit
+
+--- conversation_tasks, запись 2 ---
+id:
+24
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+task_fingerprint:
+d0528a0fe5cbb3d50882b9d8408cd799851de18effc18acb11ba5bd7df115a7d
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+RE: пролонгация договора с Солво
+task_title:
+Организовать подписание договора пролонгации с компанией «Солво»
+summary:
+А. Попов согласовал пролонгацию договора с компанией «Солво» на условиях SLA 1 («Согласен, давайте подписывать»). Дмитрию Раевскому необходимо запустить процедуру подписания договора / дополнительного соглашения.
+action_type:
+выполнить
+priority:
+normal
+deadline:
+
+status:
+needs_review
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796992680.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796995155.209764
+updated_at:
+1796995835.464844
+task_kind:
+implied
+
+--- conversation_tasks, запись 3 ---
+id:
+30
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+task_fingerprint:
+84a49597f629d3942667bc009a3edd0adcf56ed0eaab64b868f6ae97b00bb9ce
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+RE: пролонгация договора с Солво
+task_title:
+Получить согласование на пролонгацию договора с Солво
+summary:
+Дмитрий Раевский запросил согласование на пролонгацию договора с Солво в письме от 08.12.2026. Анна Попова согласилась на подписывание в письме от 11.12.2026. Задача завершена.
+action_type:
+согласовать
+priority:
+normal
+deadline:
+
+status:
+needs_review
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796688000.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796995835.464844
+updated_at:
+1796996711.52487
+task_kind:
+awaiting_response
+
+--- conversation_tasks, запись 4 ---
+id:
+35
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+task_fingerprint:
+ad0ad31223b4d607cd2257b90a058c7dd08eab13928d1e6a1ea2bc645e99108c
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAmfjhNkkURSkNBgNKUn/Lk=
+subject:
+RE: пролонгация договора с Солво
+task_title:
+Получить согласие на пролонгацию договора с Солво
+summary:
+Дмитрий Раевский запросил согласование пролонгации договора с Солво, а Анна Попова согласилась. Задача завершена.
+action_type:
+согласовать
+priority:
+normal
+deadline:
+
+status:
+new
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796735520.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796996711.52487
+updated_at:
+1796996711.52487
+task_kind:
+explicit
+
+
+################################################################################
+ПОИСК ТЕМЫ: ОЖК_о пролонгации
+################################################################################
+Совпадений: 6
+
+ТАБЛИЦА emails: найдено записей 6
+
+--- emails, запись 1 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnsndBAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+ОЖК_о пролонгации
+sender:
+vdjenko@solvo.ru
+recipients:
+d.raevskiy@best-holding.com
+message_date:
+1796298824.0
+body:
+Добрый день,
+Планируем подготовить дополнительное соглашение на пролонгацию договора 
+сопровождения на 2027 г.  Хотелось бы уточнить по уровням сопровождения 
+и их периодам, как прописываем на следующий год?
+
+-- 
+С уважением,
+Дженко Валерия,
+Специалист по договорной работе
+
+Компания СОЛВО
+
+https://www.solvo.ru
+
+
+saved_at:
+1796944466.688853
+
+--- emails, запись 2 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AABS1A++RXelQrDX2HrzHk/WAbwS/8x6AAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+RE: ОЖК_о пролонгации
+sender:
+d.raevskiy@best-holding.com
+recipients:
+vdjenko@solvo.ru
+message_date:
+1796302261.0
+body:
+Добрый день, Валерия!
+
+Напомните, пожалуйста, описания sla и их стоимость 
+Подписывать будем на год, при необхоимости в течение года допники заключим
+
+С уважением,
+Дмитрий Раевский
+Руководитель АСУ
+Группа компаний «Бест»
+📞 +7-343-253-66-06
+📞 Внутр. 5410
+📱 +7-905-802-41-09
+
+-----Original Message-----
+From: Дженко Валерия <vdjenko@solvo.ru> 
+Sent: Thursday, December 3, 2026 4:54 PM
+To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>
+Subject: ОЖК_о пролонгации
+
+Добрый день,
+Планируем подготовить дополнительное соглашение на пролонгацию договора сопровождения на 2027 г.  Хотелось бы уточнить по уровням сопровождения и их периодам, как прописываем на следующий год?
+
+--
+С уважением,
+Дженко Валерия,
+Специалист по договорной работе
+
+Компания СОЛВО
+
+https://www.solvo.ru
+
+
+saved_at:
+1796944535.578768
+
+--- emails, запись 3 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnsndCAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+sender:
+vdjenko@solvo.ru
+recipients:
+d.raevskiy@best-holding.com
+message_date:
+1796303534.0
+body:
+Прилагаю во вложении файл с описанием уровней сопровождения и их стоимостью
+
+03.12.2026 15:51, Раевский Дмитрий Вениаминович пишет:
+> Добрый день, Валерия!
+>
+> Напомните, пожалуйста, описания sla и их стоимость
+> Подписывать будем на год, при необхоимости в течение года допники заключим
+>
+> С уважением,
+> Дмитрий Раевский
+> Руководитель АСУ
+> Группа компаний «Бест»
+> 📞 +7-343-253-66-06
+> 📞 Внутр. 5410
+> 📱 +7-905-802-41-09
+>
+> -----Original Message-----
+> From: Дженко Валерия <vdjenko@solvo.ru>
+> Sent: Thursday, December 3, 2026 4:54 PM
+> To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>
+> Subject: ОЖК_о пролонгации
+>
+> Добрый день,
+> Планируем подготовить дополнительное соглашение на пролонгацию договора сопровождения на 2027 г.  Хотелось бы уточнить по уровням сопровождения и их периодам, как прописываем на следующий год?
+>
+> --
+> С уважением,
+> Дженко Валерия,
+> Специалист по договорной работе
+>
+> Компания СОЛВО
+>
+> https://www.solvo.ru
+>
+-- 
+С уважением,
+Дженко Валерия,
+Специалист по договорной работе
+
+Компания СОЛВО
+
+https://www.solvo.ru
+
+saved_at:
+1796944466.680561
+
+--- emails, запись 4 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLEhAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+sender:
+vdjenko@solvo.ru
+recipients:
+d.raevskiy@best-holding.com
+message_date:
+1796722203.0
+body:
+Добрый день,
+подскажите, есть новости?
+
+03.12.2026 16:12, Дженко Валерия пишет:
+> Прилагаю во вложении файл с описанием уровней сопровождения и их 
+> стоимостью
+>
+> 03.12.2026 15:51, Раевский Дмитрий Вениаминович пишет:
+>> Добрый день, Валерия!
+>>
+>> Напомните, пожалуйста, описания sla и их стоимость
+>> Подписывать будем на год, при необхоимости в течение года допники 
+>> заключим
+>>
+>> С уважением,
+>> Дмитрий Раевский
+>> Руководитель АСУ
+>> Группа компаний «Бест»
+>> 📞 +7-343-253-66-06
+>> 📞 Внутр. 5410
+>> 📱 +7-905-802-41-09
+>>
+>> -----Original Message-----
+>> From: Дженко Валерия <vdjenko@solvo.ru>
+>> Sent: Thursday, December 3, 2026 4:54 PM
+>> To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>
+>> Subject: ОЖК_о пролонгации
+>>
+>> Добрый день,
+>> Планируем подготовить дополнительное соглашение на пролонгацию 
+>> договора сопровождения на 2027 г.  Хотелось бы уточнить по уровням 
+>> сопровождения и их периодам, как прописываем на следующий год?
+>>
+>> -- 
+>> С уважением,
+>> Дженко Валерия,
+>> Специалист по договорной работе
+>>
+>> Компания СОЛВО
+>>
+>> https://www.solvo.ru
+>>
+-- 
+С уважением,
+Дженко Валерия,
+Специалист по договорной работе
+
+Компания СОЛВО
+
+https://www.solvo.ru
+
+
+saved_at:
+1796944460.491858
+
+--- emails, запись 5 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AABS1A++RXelQrDX2HrzHk/WAbwS/86kAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+RE: ОЖК_о пролонгации
+sender:
+d.raevskiy@best-holding.com
+recipients:
+vdjenko@solvo.ru
+message_date:
+1796739195.0
+body:
+Добрый день!
+
+Уточняю, до конца этой недели постараюсь дать информацию
+
+С уважением,
+Дмитрий Раевский
+Руководитель АСУ
+Группа компаний «Бест»
+📞 +7-343-253-66-06
+📞 Внутр. 5410
+📱 +7-905-802-41-09
+
+-----Original Message-----
+From: Дженко Валерия <vdjenko@solvo.ru> 
+Sent: Tuesday, December 8, 2026 2:30 PM
+To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>
+Subject: Re: ОЖК_о пролонгации
+
+Добрый день,
+подскажите, есть новости?
+
+03.12.2026 16:12, Дженко Валерия пишет:
+> Прилагаю во вложении файл с описанием уровней сопровождения и их 
+> стоимостью
+>
+> 03.12.2026 15:51, Раевский Дмитрий Вениаминович пишет:
+>> Добрый день, Валерия!
+>>
+>> Напомните, пожалуйста, описания sla и их стоимость Подписывать будем 
+>> на год, при необхоимости в течение года допники заключим
+>>
+>> С уважением,
+>> Дмитрий Раевский
+>> Руководитель АСУ
+>> Группа компаний «Бест»
+>> 📞 +7-343-253-66-06
+>> 📞 Внутр. 5410
+>> 📱 +7-905-802-41-09
+>>
+>> -----Original Message-----
+>> From: Дженко Валерия <vdjenko@solvo.ru>
+>> Sent: Thursday, December 3, 2026 4:54 PM
+>> To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>
+>> Subject: ОЖК_о пролонгации
+>>
+>> Добрый день,
+>> Планируем подготовить дополнительное соглашение на пролонгацию 
+>> договора сопровождения на 2027 г.  Хотелось бы уточнить по уровням 
+>> сопровождения и их периодам, как прописываем на следующий год?
+>>
+>> --
+>> С уважением,
+>> Дженко Валерия,
+>> Специалист по договорной работе
+>>
+>> Компания СОЛВО
+>>
+>> https://www.solvo.ru
+>>
+--
+С уважением,
+Дженко Валерия,
+Специалист по договорной работе
+
+Компания СОЛВО
+
+https://www.solvo.ru
+
+
+saved_at:
+1796944533.448586
+
+--- emails, запись 6 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuS6lAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+sender:
+d.raevskiy@best-holding.com
+recipients:
+vdjenko@solvo.ru
+message_date:
+1796991607.0
+body:
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Exchange Server">
+<!-- converted from text --><style><!-- .EmailQuote { margin-left: 1pt; padding-left: 4pt; border-left: #800000 2px solid; } --></style>
+</head>
+<body>
+<div>
+<div dir="auto">Здравствуйте!&nbsp;
+<div dir="auto"><br>
+</div>
+<div dir="auto">Прошу пролонгировать договор с sla 1
+<div dir="auto"><br>
+</div>
+<div dir="auto">При необходимости доработок, всегда можем заключить ДС.</div>
+</div>
+</div>
+<div class="x_gmail_extra"><br>
+<div class="x_gmail_quote">8 дек. 2026 г. 11:30 пользователь Дженко Валерия &lt;vdjenko@solvo.ru&gt; написал:<br type="attribution">
+</div>
+</div>
+</div>
+<font size="2"><span style="font-size:10pt;">
+<div class="PlainText">Добрый день,<br>
+подскажите, есть новости?<br>
+<br>
+03.12.2026 16:12, Дженко Валерия пишет:<br>
+&gt; Прилагаю во вложении файл с описанием уровней сопровождения и их <br>
+&gt; стоимостью<br>
+&gt;<br>
+&gt; 03.12.2026 15:51, Раевский Дмитрий Вениаминович пишет:<br>
+&gt;&gt; Добрый день, Валерия!<br>
+&gt;&gt;<br>
+&gt;&gt; Напомните, пожалуйста, описания sla и их стоимость<br>
+&gt;&gt; Подписывать будем на год, при необхоимости в течение года допники <br>
+&gt;&gt; заключим<br>
+&gt;&gt;<br>
+&gt;&gt; С уважением,<br>
+&gt;&gt; Дмитрий Раевский<br>
+&gt;&gt; Руководитель АСУ<br>
+&gt;&gt; Группа компаний «Бест»<br>
+&gt;&gt; 📞 &#43;7-343-253-66-06<br>
+&gt;&gt; 📞 Внутр. 5410<br>
+&gt;&gt; 📱 &#43;7-905-802-41-09<br>
+&gt;&gt;<br>
+&gt;&gt; -----Original Message-----<br>
+&gt;&gt; From: Дженко Валерия &lt;vdjenko@solvo.ru&gt;<br>
+&gt;&gt; Sent: Thursday, December 3, 2026 4:54 PM<br>
+&gt;&gt; To: Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;<br>
+&gt;&gt; Subject: ОЖК_о пролонгации<br>
+&gt;&gt;<br>
+&gt;&gt; Добрый день,<br>
+&gt;&gt; Планируем подготовить дополнительное соглашение на пролонгацию <br>
+&gt;&gt; договора сопровождения на 2027 г.&nbsp; Хотелось бы уточнить по уровням <br>
+&gt;&gt; сопровождения и их периодам, как прописываем на следующий год?<br>
+&gt;&gt;<br>
+&gt;&gt; -- <br>
+&gt;&gt; С уважением,<br>
+&gt;&gt; Дженко Валерия,<br>
+&gt;&gt; Специалист по договорной работе<br>
+&gt;&gt;<br>
+&gt;&gt; Компания СОЛВО<br>
+&gt;&gt;<br>
+&gt;&gt; <a href="https://www.solvo.ru">https://www.solvo.ru</a><br>
+&gt;&gt;<br>
+-- <br>
+С уважением,<br>
+Дженко Валерия,<br>
+Специалист по договорной работе<br>
+<br>
+Компания СОЛВО<br>
+<br>
+<a href="https://www.solvo.ru">https://www.solvo.ru</a><br>
+<br>
+</div>
+</span></font>
+</body>
+</html>
+
+saved_at:
+1796996540.880921
+
+ТАБЛИЦА conversation_analysis: найдено записей 1
+
+--- conversation_analysis, запись 1 ---
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+latest_message_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuS6lAAA=
+latest_message_date:
+1796991607.0
+analysis_status:
+completed
+analysis_error:
+
+analyzed_at:
+1796996651.294497
+created_at:
+1796945815.959644
+updated_at:
+1796996651.294497
+analyzed_prompt_version:
+5
+
+ТАБЛИЦА conversation_tasks: найдено записей 3
+
+--- conversation_tasks, запись 1 ---
+id:
+28
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+task_fingerprint:
+9d546549143c3ee4548c8437dc8a57ea4ba7ed2759417a6f94d94947eb806b94
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+task_title:
+Согласовать пролонгацию договора с SLA 1
+summary:
+Дмитрий Раевский должен согласовать пролонгацию договора с SLA 1, так как в письме от 11.12.2026 он прямо просит пролонгировать договор с указанием SLA 1. Это требует его участия в согласовании или утверждении.
+action_type:
+согласовать
+priority:
+normal
+deadline:
+1797631140.0
+status:
+needs_review
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796947200.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796995786.876874
+updated_at:
+1796996651.282909
+task_kind:
+explicit
+
+--- conversation_tasks, запись 2 ---
+id:
+33
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+task_fingerprint:
+8237516133b343559f11b3ed1726e91cc537407aa9c6d6d42619595d89c35251
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+task_title:
+Предоставить информацию о SLA и стоимости до конца недели
+summary:
+Дмитрий Раевский обещал предоставить информацию о SLA и стоимости до конца недели в ответ на запрос от Валерии Дженко. Задача не завершена, так как в последующих письмах не указано выполнение этого обещания.
+action_type:
+ответить
+priority:
+normal
+deadline:
+1796939940.0
+status:
+new
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796722200.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796996651.282909
+updated_at:
+1796996651.282909
+task_kind:
+explicit
+
+--- conversation_tasks, запись 3 ---
+id:
+34
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+task_fingerprint:
+b8bc2a7d626724e292bf4322ea6f3b7c1fdd7686d6f5fb1bc127e5fb66d39ed0
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAJCJ0pZKrVhCjwMko99ZXmI=
+subject:
+Re: ОЖК_о пролонгации
+task_title:
+Пролонгировать договор с SLA 1
+summary:
+Дмитрий Раевский просит пролонгировать договор с SLA 1 в ответ на запрос от Валерии Дженко. Задача не завершена, так как в последующих письмах не указано выполнение этого поручения.
+action_type:
+выполнить
+priority:
+normal
+deadline:
+
+status:
+new
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796991600.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796996651.282909
+updated_at:
+1796996651.282909
+task_kind:
+explicit
+
+
+################################################################################
+ПОИСК ТЕМЫ: рейс 3462
+################################################################################
+Совпадений: 2
+
+ТАБЛИЦА emails: найдено записей 2
+
+--- emails, запись 1 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF/AAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+subject:
+рейс 3462
+sender:
+o.levina@best-holding.com
+recipients:
+d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+message_date:
+1796989331.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<!--[if !mso]><style>v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style><![endif]--><style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+h5
+	{mso-style-priority:9;
+	mso-style-link:"Заголовок 5 Знак";
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-priority:99;
+	color:purple;
+	text-decoration:underline;}
+span.5
+	{mso-style-name:"Заголовок 5 Знак";
+	mso-style-priority:9;
+	mso-style-link:"Заголовок 5";
+	font-family:"Calibri Light",sans-serif;
+	color:#2F5496;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.msonormal00, li.msonormal00, div.msonormal00
+	{mso-style-name:msonormal0;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.msochpdefault, li.msochpdefault, div.msochpdefault
+	{mso-style-name:msochpdefault;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+span.emailstyle19
+	{mso-style-name:emailstyle19;
+	font-family:Aptos;
+	color:windowtext;}
+span.emailstyle23
+	{mso-style-name:emailstyle23;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.emailstyle24
+	{mso-style-name:emailstyle24;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle240
+	{mso-style-type:personal;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle25
+	{mso-style-type:personal;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle26
+	{mso-style-type:personal-reply;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US">Рейс 3462 &nbsp;не формируются документы.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><img width="1600" height="900" style="width:16.6666in;height:9.375in" id="Рисунок_x0020_1" src="cid:image002.png@01DD8986.26596A40"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p></o:p></span></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996534.35448
+
+--- emails, запись 2 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwBS1A++RXelQrDX2HrzHk/WAbwS/z13AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuOHXAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQBS1A++RXelQrDX2HrzHk/WAbwS/z13AAA=
+folder_name:
+НМЖК
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+subject:
+RE: рейс 3462
+sender:
+es.sych@rusagro.tech
+recipients:
+o.levina@best-holding.com; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+message_date:
+1796993890.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<!--[if !mso]><style>v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style><![endif]--><style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Aptos;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+h5
+	{mso-style-priority:9;
+	mso-style-link:"Заголовок 5 Знак";
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:10.0pt;
+	font-family:"Times New Roman",serif;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-priority:99;
+	color:purple;
+	text-decoration:underline;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.linebigtext, li.linebigtext, div.linebigtext
+	{mso-style-name:line_big_text;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	border:none;
+	padding:0cm;
+	font-size:14.5pt;
+	font-family:"Calibri",sans-serif;
+	font-weight:bold;}
+p.linesmalltext, li.linesmalltext, div.linesmalltext
+	{mso-style-name:line_small_text;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	border:none;
+	padding:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+span.5
+	{mso-style-name:"Заголовок 5 Знак";
+	mso-style-priority:9;
+	mso-style-link:"Заголовок 5";
+	font-family:"Calibri Light",sans-serif;
+	color:#2F5496;}
+p.msonormal00, li.msonormal00, div.msonormal00
+	{mso-style-name:msonormal0;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.msochpdefault, li.msochpdefault, div.msochpdefault
+	{mso-style-name:msochpdefault;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+span.emailstyle19
+	{mso-style-name:emailstyle19;
+	font-family:Aptos;
+	color:windowtext;}
+span.emailstyle23
+	{mso-style-name:emailstyle23;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.emailstyle24
+	{mso-style-name:emailstyle24;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle26
+	{mso-style-type:personal;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle27
+	{mso-style-type:personal;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle28
+	{mso-style-type:personal;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+span.EmailStyle29
+	{mso-style-type:personal-reply;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US">Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+</span><span lang="EN-US" style="font-size:11.0pt;mso-fareast-language:EN-US">WMS</span><span style="font-size:11.0pt;mso-fareast-language:EN-US">, пожалуйста<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><img width="1369" height="770" style="width:14.2583in;height:8.025in" id="_x0000_i1026" src="cid:image001.jpg@01DD8988.1C9EF540"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><b><span style="font-size:11.0pt">From:</span></b><span style="font-size:11.0pt"> Левина Ольга Викторовна &lt;o.levina@best-holding.com&gt;
+<br>
+<b>Sent:</b> Friday, December 11, 2026 2:42 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;; Марченко Марина Юрьевна &lt;m.verhovskaya@best-holding.com&gt;<br>
+<b>Cc:</b> Сыч Екатерина Сергеевна &lt;es.sych@rusagro.tech&gt;; 'Bykadorova, Galina' &lt;Galina.Bykadorova@asapcg.com&gt;; 3pl_otgr@best-holding.com; Усанов Дмитрий Викторович &lt;usanovdv@rusagromaslo.com&gt;; Зыбин Александр Николаевич &lt;a.zybin@best-holding.com&gt;; ЕЖК АВТО
+ специалисты &lt;autospecEGK@rusagromaslo.com&gt;; Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt;; Югас Любовь Игоревна &lt;li.yugas@rusagromaslo.com&gt;; Кочебаев Дмитрий Викторович &lt;d.kochebaev@best-holding.com&gt;; 'Polozina, Tatyana' &lt;Tatyana.Polozina@asapcg.com&gt;;
+ 'Malakhov, Alexei' &lt;Alexei.Malakhov@asapcg.com&gt;; Кемалова Анна Алексеевна &lt;a.kemalova@best-holding.com&gt;; Втюрина Ирина Владимировна &lt;vturinaiv@rusagromaslo.com&gt;; 'Strikhar, Mikhail' &lt;Mikhail.Strikhar@asapcg.com&gt;; 'Baikov, Gennadi' &lt;Gennadi.Baikov@asapcg.com&gt;;
+ 'Satunkin, Valeri' &lt;Valeri.Satunkin@asapcg.com&gt;<br>
+<b>Subject:</b> рейс 3462<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div style="border:none;border-left:solid red 6.0pt;padding:0cm 0cm 0cm 9.0pt">
+<p class="MsoNormal" style="vertical-align:middle"><b><span style="font-size:13.0pt">ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+<o:p></o:p></span></b></p>
+</div>
+<div style="border:none;border-left:solid red 6.0pt;padding:0cm 0cm 0cm 9.0pt">
+<p class="MsoNormal" style="vertical-align:middle">Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+<o:p></o:p></p>
+</div>
+<div>
+<p class="MsoNormal"><span style="font-size:11.0pt"><o:p>&nbsp;</o:p></span></p>
+</div>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US">Рейс 3462 &nbsp;не формируются документы.<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><img width="1600" height="900" style="width:16.6666in;height:9.375in" id="Рисунок_x0020_1" src="cid:image002.png@01DD8988.1C9EF540"><span style="font-size:11.0pt;mso-fareast-language:EN-US"><o:p></o:p></span></p>
+</div>
+<hr>
+<h5><font color="gray">Настоящее и любое последующее письмо компании группы ПАО &quot;Группа Русагро&quot; создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО &quot;Группа Русагро&quot; не накладывает на
+ компании группы ПАО &quot;Группа Русагро&quot; никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО &quot;Группа Русагро&quot;. Компании группы ПАО &quot;Группа Русагро&quot; не несут никакой ответственности в связи с любым
+ положением настоящего и любого последующего письма компании группы ПАО &quot;Группа Русагро&quot; и подчеркивают, что данное и любое последующее письмо компании группы ПАО &quot;Группа Русагро&quot; не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО &quot;Группа Русагро&quot; не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО &quot;Группа Русагро&quot; в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО &quot;Группа Русагро&quot; адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО &quot;Группа Русагро&quot;. Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО &quot;Группа Русагро&quot;, является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО &quot;Группа Русагро&quot; таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО &quot;Группа Русагро&quot; в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности.
+<p>This and any subsequent email is drafted and sent from the company of PJSC &quot;Rusagro Group&quot; to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect of any company of PJSC &quot;Rusagro Group&quot; including
+ financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC &quot;Rusagro Group&quot;. Companies of PJSC &quot;Rusagro Group&quot; incur no liability in respect of any provision of this and any subsequent
+ email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent email can serve as a ground for any judicial proceeding
+ in respect of any company of PJSC &quot;Rusagro Group&quot; in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third parties shall have no rights regarding any provision
+ of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email confidential in such a way and with such a degree of
+ due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC &quot;Rusagro Group&quot; in connection with a recipient’s breach of any above-stated
+ confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering
+ the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.</font>
+</h5>
+</p>
+</body>
+</html>
+
+saved_at:
+1796996536.959383
+
+ТАБЛИЦА conversation_analysis: найдено записей 1
+
+--- conversation_analysis, запись 1 ---
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+subject:
+RE: рейс 3462
+latest_message_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwBS1A++RXelQrDX2HrzHk/WAbwS/z13AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuOHXAAA=
+latest_message_date:
+1796993890.0
+analysis_status:
+completed
+analysis_error:
+
+analyzed_at:
+1796996596.114636
+created_at:
+1796994125.256428
+updated_at:
+1796996596.114636
+analyzed_prompt_version:
+5
+
+ТАБЛИЦА conversation_tasks: найдено записей 2
+
+--- conversation_tasks, запись 1 ---
+id:
+22
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+task_fingerprint:
+1f72d7bf4557069ca1b39dc90b933084a6ec62f935359ee4f59f70bebd907c25
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+subject:
+RE: рейс 3462
+task_title:
+Провести сверку заказа покупателя с регистром «АСАП Загрузка данных из WMS» по рейсу 3462
+summary:
+По рейсу 3462 не формируются документы. Требуется провести сверку заказа покупателя с регистром «АСАП Загрузка данных из WMS» для решения проблемы.
+action_type:
+проверить
+priority:
+normal
+deadline:
+
+status:
+needs_review
+responsible:
+
+source_message_date:
+1796993890.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796994252.521311
+updated_at:
+1796995732.106547
+task_kind:
+explicit
+
+--- conversation_tasks, запись 2 ---
+id:
+27
+conversation_key:
+conversation:AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+task_fingerprint:
+8d8c99eb376c54381d6353b36101b0da9d9a8301ca989199b7b0f947c88a2614
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+subject:
+RE: рейс 3462
+task_title:
+Провести сверку заказа покупателя с регистром АСАП и загрузить данные из WMS
+summary:
+Дмитрий Раевский должен выполнить сверку заказа покупателя с регистром АСАП и загрузить данные из WMS, как указано в письме от Евгения Сыча от 11.12.2026 14:58.
+action_type:
+выполнить
+priority:
+normal
+deadline:
+
+status:
+new
+responsible:
+Дмитрий Раевский
+source_message_date:
+1796993880.0
+analysis_status:
+completed
+analysis_error:
+
+created_at:
+1796995732.106547
+updated_at:
+1796996596.10491
+task_kind:
+explicit
+
+
+################################################################################
+ПОИСК ТЕМЫ: вопрос возвратов ОЖК
+################################################################################
+Совпадений: 6
+
+ТАБЛИЦА emails: найдено записей 6
+
+--- emails, запись 1 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLFmAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+вопрос возвратов ОЖК
+sender:
+a.polyakov@best-holding.com
+recipients:
+d.raevskiy@best-holding.com
+message_date:
+1796904597.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:p="urn:schemas-microsoft-com:office:powerpoint" xmlns:a="urn:schemas-microsoft-com:office:access" xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" xmlns:s="uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882" xmlns:rs="urn:schemas-microsoft-com:rowset" xmlns:z="#RowsetSchema" xmlns:b="urn:schemas-microsoft-com:office:publisher" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:c="urn:schemas-microsoft-com:office:component:spreadsheet" xmlns:odc="urn:schemas-microsoft-com:office:odc" xmlns:oa="urn:schemas-microsoft-com:office:activation" xmlns:html="http://www.w3.org/TR/REC-html40" xmlns:q="http://schemas.xmlsoap.org/soap/envelope/" xmlns:rtc="http://microsoft.com/officenet/conferencing" xmlns:D="DAV:" xmlns:Repl="http://schemas.microsoft.com/repl/" xmlns:mt="http://schemas.microsoft.com/sharepoint/soap/meetings/" xmlns:x2="http://schemas.microsoft.com/office/excel/2003/xml" xmlns:ppda="http://www.passport.com/NameSpace.xsd" xmlns:ois="http://schemas.microsoft.com/sharepoint/soap/ois/" xmlns:dir="http://schemas.microsoft.com/sharepoint/soap/directory/" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:dsp="http://schemas.microsoft.com/sharepoint/dsp" xmlns:udc="http://schemas.microsoft.com/data/udc" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:sub="http://schemas.microsoft.com/sharepoint/soap/2002/1/alerts/" xmlns:ec="http://www.w3.org/2001/04/xmlenc#" xmlns:sp="http://schemas.microsoft.com/sharepoint/" xmlns:sps="http://schemas.microsoft.com/sharepoint/soap/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:udcs="http://schemas.microsoft.com/data/udc/soap" xmlns:udcxf="http://schemas.microsoft.com/data/udc/xmlfile" xmlns:udcp2p="http://schemas.microsoft.com/data/udc/parttopart" xmlns:wf="http://schemas.microsoft.com/sharepoint/soap/workflow/" xmlns:dsss="http://schemas.microsoft.com/office/2006/digsig-setup" xmlns:dssi="http://schemas.microsoft.com/office/2006/digsig" xmlns:mdssi="http://schemas.openxmlformats.org/package/2006/digital-signature" xmlns:mver="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns:mrels="http://schemas.openxmlformats.org/package/2006/relationships" xmlns:spwp="http://microsoft.com/sharepoint/webpartpages" xmlns:ex12t="http://schemas.microsoft.com/exchange/services/2006/types" xmlns:ex12m="http://schemas.microsoft.com/exchange/services/2006/messages" xmlns:pptsl="http://schemas.microsoft.com/sharepoint/soap/SlideLibrary/" xmlns:spsl="http://microsoft.com/webservices/SharePointPortalServer/PublishedLinksService" xmlns:Z="urn:schemas-microsoft-com:" xmlns:tax="http://schemas.microsoft.com/sharepoint/taxonomy/soap/" xmlns:tns="http://schemas.microsoft.com/sharepoint/soap/recordsrepository/" xmlns:spsup="http://microsoft.com/webservices/SharePointPortalServer/UserProfileService" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:st="&#1;" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 14 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	mso-fareast-language:EN-US;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-priority:99;
+	color:purple;
+	text-decoration:underline;}
+span.EmailStyle17
+	{mso-style-type:personal-compose;
+	font-family:"Calibri","sans-serif";
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-family:"Calibri","sans-serif";
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple">
+<div class="WordSection1">
+<p class="MsoNormal">Добрый день.<o:p></o:p></p>
+<p class="MsoNormal">Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Я так понял, что в основной своей массе это товар Продкомпании.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">А уже целым/нецелым поддоном проведем возврат на ожк?<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).<o:p></o:p></p>
+<p class="MsoNormal">Продкомпанию мы можем сами в ерп агрегировать<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">С уважением,&nbsp;<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">Поляков Антон Сергеевич.<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">8-992-200-64-08<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996535.248703
+
+--- emails, запись 2 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLFnAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+sender:
+ar.popov@best-holding.com
+recipients:
+a.polyakov@best-holding.com; d.raevskiy@best-holding.com
+message_date:
+1796905161.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 15 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-fareast-language:EN-US;}
+span.EmailStyle19
+	{mso-style-type:personal-reply;
+	font-family:"Calibri",sans-serif;
+	color:windowtext;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple" style="word-wrap:break-word">
+<div class="WordSection1">
+<p class="MsoNormal">Добрый день!<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Я считаю, что на текущий момент – это единственный реально рабочий способ «<b><i><u>если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</u></i></b>».<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Если никто не возражает, то предлагаю сделать именно так, пока не будет придуман другой более простой способ, поскольку эти зависшие короба лежат давно и у них потихоньку истекает срок годности.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div>
+<div style="border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p class="MsoNormal"><b><span style="mso-fareast-language:RU">From:</span></b><span style="mso-fareast-language:RU"> Поляков Антон Сергеевич &lt;a.polyakov@best-holding.com&gt;
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:10 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;lenkovya@gmail.com&gt;; Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt;<br>
+<b>Subject:</b> вопрос возвратов ОЖК<o:p></o:p></span></p>
+</div>
+</div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Добрый день.<o:p></o:p></p>
+<p class="MsoNormal">Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Я так понял, что в основной своей массе это товар Продкомпании.<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">А уже целым/нецелым поддоном проведем возврат на ожк?<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal">С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).<o:p></o:p></p>
+<p class="MsoNormal">Продкомпанию мы можем сами в ерп агрегировать<o:p></o:p></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">С уважением,&nbsp;<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">Поляков Антон Сергеевич.<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;<o:p></o:p></span></p>
+<p class="MsoNormal" style="mso-margin-top-alt:auto;mso-margin-bottom-alt:auto"><span style="mso-fareast-language:RU">8-992-200-64-08<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996535.237823
+
+--- emails, запись 3 ---
+direction:
+sent
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuS6hAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AAA=
+folder_name:
+Отправленные
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+sender:
+d.raevskiy@best-holding.com
+recipients:
+ar.popov@best-holding.com
+message_date:
+1796906899.0
+body:
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+</head>
+<body>
+<div dir="auto">
+<div>Надо обсудить с ежк процесс, пока нет возможности просто передавать на агрегацию, только в составе отгрузки.&nbsp; А своими кодами мы не можем агрегировать короба ежк?&nbsp;<br>
+<div class="gmail_extra"><br>
+<div class="gmail_quote">10 дек. 2026 г. 14:19 пользователь Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt; написал:<br type="attribution">
+<blockquote class="quote" style="margin:0 0 0 .8ex;border-left:1px #ccc solid;padding-left:1ex">
+<div style="word-wrap:break-word">
+<div>
+<p>Добрый день!</p>
+<p>&nbsp;</p>
+<p>Я считаю, что на текущий момент – это единственный реально рабочий способ «<b><i><u>если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</u></i></b>».</p>
+<p>&nbsp;</p>
+<p>Если никто не возражает, то предлагаю сделать именно так, пока не будет придуман другой более простой способ, поскольку эти зависшие короба лежат давно и у них потихоньку истекает срок годности.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<div>
+<div style="border:none;border-top:solid #e1e1e1 1pt;padding:3pt 0cm 0cm 0cm">
+<p><b>From:</b> Поляков Антон Сергеевич &lt;a.polyakov@best-holding.com&gt; <br>
+<b>Sent:</b> Thursday, December 10, 2026 5:10 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;lenkovya@gmail.com&gt;; Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt;<br>
+<b>Subject:</b> вопрос возвратов ОЖК</p>
+</div>
+</div>
+<p>&nbsp;</p>
+<p>Добрый день.</p>
+<p>Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.</p>
+<p>&nbsp;</p>
+<p>Я так понял, что в основной своей массе это товар Продкомпании.</p>
+<p>&nbsp;</p>
+<p>Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>А уже целым/нецелым поддоном проведем возврат на ожк?</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).</p>
+<p>Продкомпанию мы можем сами в ерп агрегировать</p>
+<p>&nbsp;</p>
+<p>С уважением,&nbsp;</p>
+<p>Поляков Антон Сергеевич.</p>
+<p>Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;</p>
+<p>8-992-200-64-08</p>
+<p>&nbsp;</p>
+</div>
+</div>
+</blockquote>
+</div>
+<br>
+</div>
+</div>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996540.944514
+
+--- emails, запись 4 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLFqAAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+sender:
+a.polyakov@best-holding.com
+recipients:
+d.raevskiy@best-holding.com; ar.popov@best-holding.com
+message_date:
+1796906997.0
+body:
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:p="urn:schemas-microsoft-com:office:powerpoint" xmlns:a="urn:schemas-microsoft-com:office:access" xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882" xmlns:s="uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882" xmlns:rs="urn:schemas-microsoft-com:rowset" xmlns:z="#RowsetSchema" xmlns:b="urn:schemas-microsoft-com:office:publisher" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:c="urn:schemas-microsoft-com:office:component:spreadsheet" xmlns:odc="urn:schemas-microsoft-com:office:odc" xmlns:oa="urn:schemas-microsoft-com:office:activation" xmlns:html="http://www.w3.org/TR/REC-html40" xmlns:q="http://schemas.xmlsoap.org/soap/envelope/" xmlns:rtc="http://microsoft.com/officenet/conferencing" xmlns:D="DAV:" xmlns:Repl="http://schemas.microsoft.com/repl/" xmlns:mt="http://schemas.microsoft.com/sharepoint/soap/meetings/" xmlns:x2="http://schemas.microsoft.com/office/excel/2003/xml" xmlns:ppda="http://www.passport.com/NameSpace.xsd" xmlns:ois="http://schemas.microsoft.com/sharepoint/soap/ois/" xmlns:dir="http://schemas.microsoft.com/sharepoint/soap/directory/" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:dsp="http://schemas.microsoft.com/sharepoint/dsp" xmlns:udc="http://schemas.microsoft.com/data/udc" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:sub="http://schemas.microsoft.com/sharepoint/soap/2002/1/alerts/" xmlns:ec="http://www.w3.org/2001/04/xmlenc#" xmlns:sp="http://schemas.microsoft.com/sharepoint/" xmlns:sps="http://schemas.microsoft.com/sharepoint/soap/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:udcs="http://schemas.microsoft.com/data/udc/soap" xmlns:udcxf="http://schemas.microsoft.com/data/udc/xmlfile" xmlns:udcp2p="http://schemas.microsoft.com/data/udc/parttopart" xmlns:wf="http://schemas.microsoft.com/sharepoint/soap/workflow/" xmlns:dsss="http://schemas.microsoft.com/office/2006/digsig-setup" xmlns:dssi="http://schemas.microsoft.com/office/2006/digsig" xmlns:mdssi="http://schemas.openxmlformats.org/package/2006/digital-signature" xmlns:mver="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:m="http://schemas.microsoft.com/office/2004/12/omml" xmlns:mrels="http://schemas.openxmlformats.org/package/2006/relationships" xmlns:spwp="http://microsoft.com/sharepoint/webpartpages" xmlns:ex12t="http://schemas.microsoft.com/exchange/services/2006/types" xmlns:ex12m="http://schemas.microsoft.com/exchange/services/2006/messages" xmlns:pptsl="http://schemas.microsoft.com/sharepoint/soap/SlideLibrary/" xmlns:spsl="http://microsoft.com/webservices/SharePointPortalServer/PublishedLinksService" xmlns:Z="urn:schemas-microsoft-com:" xmlns:tax="http://schemas.microsoft.com/sharepoint/taxonomy/soap/" xmlns:tns="http://schemas.microsoft.com/sharepoint/soap/recordsrepository/" xmlns:spsup="http://microsoft.com/webservices/SharePointPortalServer/UserProfileService" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:st="&#1;" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="Generator" content="Microsoft Word 14 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:Tahoma;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:blue;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{mso-style-priority:99;
+	color:purple;
+	text-decoration:underline;}
+p
+	{mso-style-priority:99;
+	mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman","serif";}
+span.EmailStyle18
+	{mso-style-type:personal-reply;
+	font-family:"Calibri","sans-serif";
+	color:#1F497D;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-family:"Calibri","sans-serif";
+	mso-fareast-language:EN-US;}
+@page WordSection1
+	{size:612.0pt 792.0pt;
+	margin:2.0cm 42.5pt 2.0cm 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext="edit" spidmax="1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext="edit">
+<o:idmap v:ext="edit" data="1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang="RU" link="blue" vlink="purple">
+<div class="WordSection1">
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;color:#1F497D">Я так понял, там больше про возвраты с продкомпании. Насчет возвратов с ежк, можно просто со сканировать коды коробок и код киту.Им отравить, пусть сами с агрегируют<o:p></o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;color:#1F497D"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><span style="font-size:11.0pt;font-family:&quot;Calibri&quot;,&quot;sans-serif&quot;;color:#1F497D"><o:p>&nbsp;</o:p></span></p>
+<p class="MsoNormal"><b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">From:</span></b><span style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;"> Раевский Дмитрий Вениаминович
+<br>
+<b>Sent:</b> Thursday, December 10, 2026 5:48 PM<br>
+<b>To:</b> Попов Артемий Александрович<br>
+<b>Cc:</b> Поляков Антон Сергеевич; Ленков ЮА(Дом)<br>
+<b>Subject:</b> RE: вопрос возвратов ОЖК<o:p></o:p></span></p>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div>
+<div>
+<p class="MsoNormal">Надо обсудить с ежк процесс, пока нет возможности просто передавать на агрегацию, только в составе отгрузки.&nbsp; А своими кодами мы не можем агрегировать короба ежк?&nbsp;<o:p></o:p></p>
+<div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+<div>
+<p class="MsoNormal">10 дек. 2026 г. 14:19 пользователь Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt; написал:<o:p></o:p></p>
+<div>
+<div>
+<p>Добрый день!<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Я считаю, что на текущий момент – это единственный реально рабочий способ «<b><i><u>если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?</u></i></b>».<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Если никто не возражает, то предлагаю сделать именно так, пока не будет придуман другой более простой способ, поскольку эти зависшие короба лежат давно и у них потихоньку истекает срок годности.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<div>
+<div style="border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0cm 0cm 0cm">
+<p><b>From:</b> Поляков Антон Сергеевич &lt;a.polyakov@best-holding.com&gt; <br>
+<b>Sent:</b> Thursday, December 10, 2026 5:10 PM<br>
+<b>To:</b> Раевский Дмитрий Вениаминович &lt;d.raevskiy@best-holding.com&gt;<br>
+<b>Cc:</b> Ленков ЮА(Дом) &lt;lenkovya@gmail.com&gt;; Попов Артемий Александрович &lt;ar.popov@best-holding.com&gt;<br>
+<b>Subject:</b> вопрос возвратов ОЖК<o:p></o:p></p>
+</div>
+</div>
+<p>&nbsp;<o:p></o:p></p>
+<p>Добрый день.<o:p></o:p></p>
+<p>Сейчас был на ожк, у них есть проблема с принятием возврата покоробочно.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Я так понял, что в основной своей массе это товар Продкомпании.<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>Не облегчит ли нам процедуру возврата, если мы эти коробки , принадлежащие продкомпании, изначально с агрегируем под новые киту коды?<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>А уже целым/нецелым поддоном проведем возврат на ожк?<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>С возвратом товара по коробочно с ежк также можно поступить(только там придется в ежк отправлять коды для агрегации).<o:p></o:p></p>
+<p>Продкомпанию мы можем сами в ерп агрегировать<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+<p>С уважением,&nbsp;<o:p></o:p></p>
+<p>Поляков Антон Сергеевич.<o:p></o:p></p>
+<p>Специалист по маркировке завода безалкогольных напитков ООО &quot;Чистогорье&quot;&nbsp;&nbsp;<o:p></o:p></p>
+<p>8-992-200-64-08<o:p></o:p></p>
+<p>&nbsp;<o:p></o:p></p>
+</div>
+</div>
+</div>
+<p class="MsoNormal"><o:p>&nbsp;</o:p></p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
+
+saved_at:
+1796996534.545742
+
+--- emails, запись 5 ---
+direction:
+incoming
+item_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF3AAA=
+folder_id:
+AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAuAAAAAADFqH6OJrMdTaXq5pdyj6v3AQCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAAA=
+folder_name:
+Входящие
+conversation_id:
+AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAOvxCn+jp0lRtQ4OXh79Kcc=
+subject:
+RE: вопрос возвратов ОЖК
+sender:
+ar.popov@best-holding.com
+recipients:
+a.polyakov@best-holding.com; d.raevskiy@best-holding.com
+message_date:
+1796971767.0
+body:
