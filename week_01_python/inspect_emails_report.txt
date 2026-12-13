@@ -1,0 +1,1361 @@
+База: C:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant.db
+Всего писем в базе: 1345
+Найдено писем по заданным темам: 10
+
+====================================================================================================
+ПИСЬМО №1
+====================================================================================================
+Дата:          11.12.2026 13:42:11
+Направление:   ПОЛУЧЕНО
+Тема:          рейс 3462
+Отправитель:   o.levina@best-holding.com
+Получатели:    d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLF/AAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ Рейс 3462  не формируются документы.
+
+====================================================================================================
+ПИСЬМО №2
+====================================================================================================
+Дата:          11.12.2026 14:58:10
+Направление:   ПОЛУЧЕНО
+Тема:          RE: рейс 3462
+Отправитель:   es.sych@rusagro.tech
+Получатели:    o.levina@best-holding.com; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         НМЖК
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwBS1A++RXelQrDX2HrzHk/WAbwS/z13AACDfcVY3fIvQ4+x/Yxy9iPdAAMnuOHXAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна <o.levina@best-holding.com>
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_otgr@best-holding.com; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО
+ специалисты <autospecEGK@rusagromaslo.com>; Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>;
+ 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>; Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>;
+ 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает на
+ компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с любым
+ положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности.
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect of any company of PJSC "Rusagro Group" including
+ financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability in respect of any provision of this and any subsequent
+ email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent email can serve as a ground for any judicial proceeding
+ in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third parties shall have no rights regarding any provision
+ of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email confidential in such a way and with such a degree of
+ due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated
+ confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering
+ the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №3
+====================================================================================================
+Дата:          11.12.2026 15:24:17
+Направление:   ОТПРАВЛЕНО
+Тема:          изменения в расширении 
+Отправитель:   d.raevskiy@best-holding.com
+Получатели:    s.knyazev@otdelit.ru; p.bulatov@otdelit.ru
+Папка:         Отправленные
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAAJZ6oO750Eop6+6NVuZcfg=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN80AABS1A++RXelQrDX2HrzHk/WAbwS/87FAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+Добрый день, коллеги ! 
+
+ По одной из заявок ГК «Эрикос» были внесены изменения в расширение ИТИ Производство. Прошу согласовать данные изменения
+ и зафиксировать их в истории доработок для учета при последующих обновлениях. 
+
+ Изменения в расширении ИТИ Производство: 
+
+ В документ «Выпуск» добавлен реквизит «эриНекорректныйВыпуск» (тип Булево). 
+
+ В форме списка документа «Выпуск» в настройках списка в запрос добавлено поле «ДокументВыпуск.эриНекорректныйВыпуск». 
+
+ Изменения в основной конфигурации: 
+
+ Общий модуль «эриУправлениеФормамиСервер»: 
+
+ Добавлена процедура ДобавитьУсловноеОформлениеСпискаДокументаВыпуск(). 
+
+ В процедуру ПриСозданииНаСервере_Документ_Выпуск_ФормаДокумента() добавлен новый элемент формы с проверкой доступности по ролям. 
+
+ В процедуру ПриСозданииНаСервере_Документ_Выпуск_ФормаСписка() добавлена установка признака обязательного использования реквизита в запросе и вызов процедуры ДобавитьУсловноеОформлениеСпискаДокументаВыпуск(). 
+
+ Изменения применены в базе: Srvr="k4104"; Ref="erp_ericos". 
+
+ Прошу проверить внесенные изменения и дать обратную связь по результатам проверки. 
+
+ С уважением,
+
+ Дмитрий Раевский 
+
+Руководитель АСУ
+
+Группа компаний «Бест»
+
+ 📞 +7-343-253-66-06
+
+ 📞 Внутр. 5410
+
+ 📱 +7-905-802-41-09
+
+====================================================================================================
+ПИСЬМО №4
+====================================================================================================
+Дата:          11.12.2026 17:39:33
+Направление:   ПОЛУЧЕНО
+Тема:          рейс 3462
+Отправитель:   a.kemalova@best-holding.com
+Получатели:    es.sych@rusagro.tech; o.levina@best-holding.com; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGDAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 ,
+ доб. 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [mailto:es.sych@rusagro.tech]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна <o.levina@best-holding.com>
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_otgr@best-holding.com; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО
+ специалисты <autospecEGK@rusagromaslo.com>; Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>;
+ 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>; Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>;
+ 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №5
+====================================================================================================
+Дата:          11.12.2026 18:09:57
+Направление:   ПОЛУЧЕНО
+Тема:          Запрос получен: изменения в расширении
+Отправитель:   sd@otdelit.ru
+Получатели:    d.raevskiy@best-holding.com; a.belysh@iti.planfix.ru; a.motovilov@iti.planfix.ru; ShumakovNG@iti.planfix.ru; i.vorkunov@iti.planfix.ru
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQALZKoz5edZVJmtGUAMLSbe8=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGEAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+p {margin:0; padding: 0; font-size: 14px; } table.pf-ckeditor-table { border-collapse: collapse; border: 1px solid #e2e2e2; } table.pf-ckeditor-table td { padding: 3px 10px; border: 1px solid #e2e2e2;} 
+
+ Здравствуйте, !
+
+По Вашему письму создана задача номер:  150239 
+
+Если у Вас появится дополнительная информация по этому поводу, необходимо отправить ее ответом на данное письмо.
+
+ Название: 
+
+ изменения в расширении
+
+ Описание: 
+
+ изменения в расширении 
+
+ Добрый день, коллеги ! 
+
+ По одной из заявок ГК «Эрикос» были внесены изменения в расширение ИТИ Производство. Прошу согласовать данные изменения и зафиксировать их в истории доработок для учета при последующих обновлениях. 
+
+ Изменения в расширении ИТИ Производство: 
+
+ В документ «Выпуск» добавлен реквизит «эриНекорректныйВыпуск» (тип Булево). 
+
+ В форме списка документа «Выпуск» в настройках списка в запрос добавлено поле «ДокументВыпуск.эриНекорректныйВыпуск». 
+
+ Изменения в основной конфигурации: 
+
+ Общий модуль «эриУправлениеФормамиСервер»: 
+
+ Добавлена процедура ДобавитьУсловноеОформлениеСпискаДокументаВыпуск(). 
+
+ В процедуру ПриСозданииНаСервере_Документ_Выпуск_ФормаДокумента() добавлен новый элемент формы с проверкой доступности по ролям. 
+
+ В процедуру ПриСозданииНаСервере_Документ_Выпуск_ФормаСписка() добавлена установка признака обязательного использования реквизита в запросе и вызов процедуры ДобавитьУсловноеОформлениеСпискаДокументаВыпуск(). 
+
+ Изменения применены в базе: Srvr="k4104"; Ref="erp_ericos". 
+
+ Прошу проверить внесенные изменения и дать обратную связь по результатам проверки. 
+
+ С уважением,
+
+ Дмитрий Раевский 
+
+Руководитель АСУ
+
+Группа компаний «Бест»
+
+ 📞 +7-343-253-66-06
+
+ 📞 Внутр. 5410
+
+ 📱 +7-905-802-41-09 
+
+ С уважением, 
+
+ Служба сервиса ИТ Индустрия 
+
+ г. Екатеринбург, ул. Белинского 56, оф. 806 
+
+ (343)
+ 204-72-00 
+
+ sd@otdelit.ru 
+
+ www.otdelit.ru
+
+====================================================================================================
+ПИСЬМО №6
+====================================================================================================
+Дата:          11.12.2026 19:23:59
+Направление:   ПОЛУЧЕНО
+Тема:          RE: рейс 3462
+Отправитель:   minkhazova@rusagromaslo.com
+Получатели:    a.kemalova@best-holding.com; es.sych@rusagro.tech; o.levina@best-holding.com; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAFZSzogdxkWwrLxwFBwngKg=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGGAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ В Асап пусто 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail: minkhazova@rusagromaslo.com 
+
+ From: Кемалова Анна Алексеевна <a.kemalova@best-holding.com>
+
+ Sent: Friday, December 11, 2026 8:40 PM
+
+ To: Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; Левина Ольга Викторовна <o.levina@best-holding.com>; Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_Отгрузка <3pl_otgr@best-holding.com>; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО специалисты <autospecEGK@rusagromaslo.com>;
+ Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>; 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>;
+ Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>; 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 , доб.
+ 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [ mailto:es.sych@rusagro.tech ]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >;
+ 3pl_otgr@best-holding.com ; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >; Зыбин Александр Николаевич < a.zybin@best-holding.com >;
+ ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >; Югас Любовь Игоревна < li.yugas@rusagromaslo.com >;
+ Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >; 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >;
+ Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает на
+ компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с любым
+ положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности.
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect of any company of PJSC "Rusagro Group" including
+ financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability in respect of any provision of this and any subsequent
+ email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent email can serve as a ground for any judicial proceeding
+ in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third parties shall have no rights regarding any provision
+ of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email confidential in such a way and with such a degree of
+ due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated
+ confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering
+ the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №7
+====================================================================================================
+Дата:          11.12.2026 19:45:09
+Направление:   ПОЛУЧЕНО
+Тема:           рейс 3462
+Отправитель:   o.levina@best-holding.com
+Получатели:    minkhazova@rusagromaslo.com; a.kemalova@best-holding.com; es.sych@rusagro.tech; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAIVzwbuSrEyEkl9aNYsG+9I=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGHAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ From: Минхазова Роза Гаффановна <minkhazova@rusagromaslo.com>
+
+ Sent: Friday, December 11, 2026 9:24 PM
+
+ To: Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; Левина Ольга Викторовна <o.levina@best-holding.com>; Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_Отгрузка <3pl_otgr@best-holding.com>; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО специалисты <autospecEGK@rusagromaslo.com>;
+ Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>; 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>;
+ Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>; 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: RE: рейс 3462 
+
+ В Асап пусто 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >
+
+ Sent: Friday, December 11, 2026 8:40 PM
+
+ To: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >; Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >;
+ Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 , доб.
+ 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [ mailto:es.sych@rusagro.tech ]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >;
+ 3pl_otgr@best-holding.com ; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >; Зыбин Александр Николаевич < a.zybin@best-holding.com >;
+ ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >; Югас Любовь Игоревна < li.yugas@rusagromaslo.com >;
+ Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >; 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >;
+ Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does
+ not impose any obligation in respect of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC
+ "Rusagro Group" incur no liability in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation.
+ No provision of this and any subsequent email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated
+ for disclosure to any third party. Third parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions
+ of this and any subsequent email confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any
+ company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment
+ terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №8
+====================================================================================================
+Дата:          11.12.2026 20:32:37
+Направление:   ПОЛУЧЕНО
+Тема:          RE:  рейс 3462
+Отправитель:   minkhazova@rusagromaslo.com
+Получатели:    o.levina@best-holding.com; a.kemalova@best-holding.com; es.sych@rusagro.tech; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAIVzwbuSrEyEkl9aNYsG+9I=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGIAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ Собрана другая партия 1100212826112821048(в заказе) по вмс -1100212826112820045 -1уп,поэтому не проводиться РТУ 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail: minkhazova@rusagromaslo.com 
+
+ From: Левина Ольга Викторовна <o.levina@best-holding.com>
+
+ Sent: Friday, December 11, 2026 10:45 PM
+
+ To: Минхазова Роза Гаффановна <minkhazova@rusagromaslo.com>; Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна
+ <m.verhovskaya@best-holding.com>
+
+ Cc: 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_Отгрузка <3pl_otgr@best-holding.com>; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО специалисты <autospecEGK@rusagromaslo.com>;
+ Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>; 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>;
+ Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>; 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ From: Минхазова Роза Гаффановна < minkhazova@rusagromaslo.com >
+
+ Sent: Friday, December 11, 2026 9:24 PM
+
+ To: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >;
+ Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: RE: рейс 3462 
+
+ В Асап пусто 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >
+
+ Sent: Friday, December 11, 2026 8:40 PM
+
+ To: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >; Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >;
+ Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 , доб.
+ 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [ mailto:es.sych@rusagro.tech ]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >;
+ 3pl_otgr@best-holding.com ; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >; Зыбин Александр Николаевич < a.zybin@best-holding.com >;
+ ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >; Югас Любовь Игоревна < li.yugas@rusagromaslo.com >;
+ Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >; 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >;
+ Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does
+ not impose any obligation in respect of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC
+ "Rusagro Group" incur no liability in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation.
+ No provision of this and any subsequent email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated
+ for disclosure to any third party. Third parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions
+ of this and any subsequent email confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any
+ company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment
+ terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает на
+ компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с любым
+ положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности.
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect of any company of PJSC "Rusagro Group" including
+ financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability in respect of any provision of this and any subsequent
+ email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent email can serve as a ground for any judicial proceeding
+ in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third parties shall have no rights regarding any provision
+ of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email confidential in such a way and with such a degree of
+ due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated
+ confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering
+ the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №9
+====================================================================================================
+Дата:          11.12.2026 22:05:58
+Направление:   ПОЛУЧЕНО
+Тема:          RE:  рейс 3462
+Отправитель:   minkhazova@rusagromaslo.com
+Получатели:    o.levina@best-holding.com; a.kemalova@best-holding.com; es.sych@rusagro.tech; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQAIVzwbuSrEyEkl9aNYsG+9I=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGJAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ РТУ проведена
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail: minkhazova@rusagromaslo.com 
+
+ From: Минхазова Роза Гаффановна <minkhazova@rusagromaslo.com>
+
+ Sent: Friday, December 11, 2026 11:32 PM
+
+ To: Левина Ольга Викторовна <o.levina@best-holding.com>; Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_Отгрузка <3pl_otgr@best-holding.com>; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО специалисты <autospecEGK@rusagromaslo.com>;
+ Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>; 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>;
+ Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>; 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: RE: рейс 3462 
+
+ Собрана другая партия 1100212826112821048(в заказе) по вмс -1100212826112820045 -1уп,поэтому не проводиться РТУ 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 10:45 PM
+
+ To: Минхазова Роза Гаффановна < minkhazova@rusagromaslo.com >; Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Сыч Екатерина Сергеевна < es.sych@rusagro.tech >;
+ Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ From: Минхазова Роза Гаффановна < minkhazova@rusagromaslo.com >
+
+ Sent: Friday, December 11, 2026 9:24 PM
+
+ To: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >;
+ Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: RE: рейс 3462 
+
+ В Асап пусто 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >
+
+ Sent: Friday, December 11, 2026 8:40 PM
+
+ To: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >; Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >;
+ Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 , доб.
+ 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [ mailto:es.sych@rusagro.tech ]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >;
+ 3pl_otgr@best-holding.com ; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >; Зыбин Александр Николаевич < a.zybin@best-holding.com >;
+ ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >; Югас Любовь Игоревна < li.yugas@rusagromaslo.com >;
+ Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >; 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >;
+ Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does
+ not impose any obligation in respect of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC
+ "Rusagro Group" incur no liability in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation.
+ No provision of this and any subsequent email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated
+ for disclosure to any third party. Third parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions
+ of this and any subsequent email confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any
+ company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment
+ terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает на
+ компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с любым
+ положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности.
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect of any company of PJSC "Rusagro Group" including
+ financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability in respect of any provision of this and any subsequent
+ email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent email can serve as a ground for any judicial proceeding
+ in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third parties shall have no rights regarding any provision
+ of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email confidential in such a way and with such a degree of
+ due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group" in connection with a recipient’s breach of any above-stated
+ confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates, etc.) and/or confirming to the counterparty the fact of entering
+ the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+ПИСЬМО №10
+====================================================================================================
+Дата:          12.12.2026 00:23:47
+Направление:   ПОЛУЧЕНО
+Тема:            рейс 3462
+Отправитель:   a.kemalova@best-holding.com
+Получатели:    minkhazova@rusagromaslo.com; es.sych@rusagro.tech; d.raevskiy@best-holding.com; m.verhovskaya@best-holding.com
+Папка:         Входящие
+Conversation:  AAQkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQAQABP+f+qrs0g5mzthYbQrLbY=
+Item ID:       AAMkAGMyNjQ5YTQyLWM5ZTgtNGJjNC1hMGZmLTc1MGU5ZTgyYmZjYQBGAAAAAADFqH6OJrMdTaXq5pdyj6v3BwCDfcVY3fIvQ4+x/Yxy9iPdAAAAfN8yAACDfcVY3fIvQ4+x/Yxy9iPdAAMnuLGKAAA=
+
+ТЕКСТ ПИСЬМА:
+----------------------------------------------------------------------------------------------------
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+
+ Просьба провести рту. 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 ,
+ доб. 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E - mail : 
+ a.kemalova@best-holding.com 
+
+ From: Минхазова Роза Гаффановна [mailto:minkhazova@rusagromaslo.com]
+
+ Sent: Saturday, December 12, 2026 1:06 AM
+
+ To: Левина Ольга Викторовна; Кемалова Анна Алексеевна; Сыч Екатерина Сергеевна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Втюрина Ирина
+ Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ РТУ проведена
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail: minkhazova@rusagromaslo.com 
+
+ From: Минхазова Роза Гаффановна <minkhazova@rusagromaslo.com>
+
+ Sent: Friday, December 11, 2026 11:32 PM
+
+ To: Левина Ольга Викторовна <o.levina@best-holding.com>; Кемалова Анна Алексеевна <a.kemalova@best-holding.com>; Сыч Екатерина Сергеевна <es.sych@rusagro.tech>; Раевский Дмитрий Вениаминович <d.raevskiy@best-holding.com>; Марченко Марина Юрьевна <m.verhovskaya@best-holding.com>
+
+ Cc: 'Bykadorova, Galina' <Galina.Bykadorova@asapcg.com>; 3pl_Отгрузка <3pl_otgr@best-holding.com>; Усанов Дмитрий Викторович <usanovdv@rusagromaslo.com>; Зыбин Александр Николаевич <a.zybin@best-holding.com>; ЕЖК АВТО специалисты <autospecEGK@rusagromaslo.com>;
+ Попов Артемий Александрович <ar.popov@best-holding.com>; Югас Любовь Игоревна <li.yugas@rusagromaslo.com>; Кочебаев Дмитрий Викторович <d.kochebaev@best-holding.com>; 'Polozina, Tatyana' <Tatyana.Polozina@asapcg.com>; 'Malakhov, Alexei' <Alexei.Malakhov@asapcg.com>;
+ Втюрина Ирина Владимировна <vturinaiv@rusagromaslo.com>; 'Strikhar, Mikhail' <Mikhail.Strikhar@asapcg.com>; 'Baikov, Gennadi' <Gennadi.Baikov@asapcg.com>; 'Satunkin, Valeri' <Valeri.Satunkin@asapcg.com>
+
+ Subject: RE: рейс 3462 
+
+ Собрана другая партия 1100212826112821048(в заказе) по вмс -1100212826112820045 -1уп,поэтому не проводиться РТУ 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 10:45 PM
+
+ To: Минхазова Роза Гаффановна < minkhazova@rusagromaslo.com >; Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Сыч Екатерина Сергеевна < es.sych@rusagro.tech >;
+ Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ From: Минхазова Роза Гаффановна < minkhazova@rusagromaslo.com >
+
+ Sent: Friday, December 11, 2026 9:24 PM
+
+ To: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >;
+ Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: RE: рейс 3462 
+
+ В Асап пусто 
+
+ С уважением,
+
+ Минхазова Роза 
+
+ Оператор по обработке документов 
+
+ Склад готовой продукции, сырья и материалов 
+
+ 620085, г. Екатеринбург, ул. Титова, д. 27 
+
+ Тел. +7 343 210-00-23, доб. 55739 | Моб. +79089012360 
+
+ e-mail:
+ minkhazova@rusagromaslo.com 
+
+ From: Кемалова Анна Алексеевна < a.kemalova@best-holding.com >
+
+ Sent: Friday, December 11, 2026 8:40 PM
+
+ To: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; Левина Ольга Викторовна < o.levina@best-holding.com >; Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >;
+ Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >; 3pl_Отгрузка < 3pl_otgr@best-holding.com >; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >;
+ Зыбин Александр Николаевич < a.zybin@best-holding.com >; ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >;
+ Югас Любовь Игоревна < li.yugas@rusagromaslo.com >; Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >;
+ 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Просьба провести рту, водитель ждет документы 
+
+ С уважением,                                       
+
+ Кемалова Анна Алексеевна 
+
+ Оператор ПК
+
+ Раб.тел .:
+ + 8-343-253-66-56 ,
+ доб. 5104 
+
+ Моб.тел.:+8-909-02-22-218
+
+ 624016, Россия, Свердловская область,
+
+ Челябинский тракт, 25 км, помещение 95 
+
+ E-mail: 
+ a.kemalova@best-holding.com 
+
+ From: Сыч Екатерина Сергеевна [ mailto:es.sych@rusagro.tech ]
+
+ Sent: Friday, December 11, 2026 5:58 PM
+
+ To: Левина Ольга Викторовна; Раевский Дмитрий Вениаминович; Марченко Марина Юрьевна
+
+ Cc: 'Bykadorova, Galina'; 3pl_Отгрузка; Усанов Дмитрий Викторович; Зыбин Александр Николаевич; ЕЖК АВТО специалисты; Попов Артемий Александрович; Югас Любовь Игоревна; Кочебаев Дмитрий Викторович; 'Polozina, Tatyana'; 'Malakhov, Alexei'; Кемалова Анна
+ Алексеевна; Втюрина Ирина Владимировна; 'Strikhar, Mikhail'; 'Baikov, Gennadi'; 'Satunkin, Valeri'
+
+ Subject: RE: рейс 3462 
+
+ Проведите сверку заказа покупателя с регистром АСАП Загрузка данных из
+ WMS , пожалуйста 
+
+ From: Левина Ольга Викторовна < o.levina@best-holding.com >
+
+ Sent: Friday, December 11, 2026 2:42 PM
+
+ To: Раевский Дмитрий Вениаминович < d.raevskiy@best-holding.com >; Марченко Марина Юрьевна < m.verhovskaya@best-holding.com >
+
+ Cc: Сыч Екатерина Сергеевна < es.sych@rusagro.tech >; 'Bykadorova, Galina' < Galina.Bykadorova@asapcg.com >;
+ 3pl_otgr@best-holding.com ; Усанов Дмитрий Викторович < usanovdv@rusagromaslo.com >; Зыбин Александр Николаевич < a.zybin@best-holding.com >;
+ ЕЖК АВТО специалисты < autospecEGK@rusagromaslo.com >; Попов Артемий Александрович < ar.popov@best-holding.com >; Югас Любовь Игоревна < li.yugas@rusagromaslo.com >;
+ Кочебаев Дмитрий Викторович < d.kochebaev@best-holding.com >; 'Polozina, Tatyana' < Tatyana.Polozina@asapcg.com >; 'Malakhov, Alexei' < Alexei.Malakhov@asapcg.com >;
+ Кемалова Анна Алексеевна < a.kemalova@best-holding.com >; Втюрина Ирина Владимировна < vturinaiv@rusagromaslo.com >; 'Strikhar, Mikhail' < Mikhail.Strikhar@asapcg.com >;
+ 'Baikov, Gennadi' < Gennadi.Baikov@asapcg.com >; 'Satunkin, Valeri' < Valeri.Satunkin@asapcg.com >
+
+ Subject: рейс 3462 
+
+ ВНЕШНЯЯ ЭЛЕКТРОННАЯ ПОЧТА
+
+ Если отправитель почты Вам неизвестен или сомневаетесь в безопасности письма, не переходите по ссылкам и не запускайте вложения
+
+ Рейс 3462  не формируются документы. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney. 
+
+ Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" создано и направлено получателю исключительно в информационных целях. Настоящее и любое последующее письмо компании группы ПАО "Группа Русагро" не накладывает
+ на компании группы ПАО "Группа Русагро" никаких обязательств, в том числе финансовых, и ни одно его положение не является обязывающим для компаний группы ПАО "Группа Русагро". Компании группы ПАО "Группа Русагро" не несут никакой ответственности в связи с
+ любым положением настоящего и любого последующего письма компании группы ПАО "Группа Русагро" и подчеркивают, что данное и любое последующее письмо компании группы ПАО "Группа Русагро" не является какой-либо формой оферты или акцепта по смыслу любого применимого
+ законодательства. Ни одно из положений данного и любого последующего письма компании группы ПАО "Группа Русагро" не может служить основанием для любого судебного разбирательства в отношении компаний группы ПАО "Группа Русагро" в любой юрисдикции. Настоящее
+ и любое последующее письмо компании группы ПАО "Группа Русагро" адресовано непосредственно получателю и не предназначено для раскрытия любым третьим лицам. Третьи лица не имеют никаких прав относительно любых положений настоящего и любого последующего письма
+ компании группы ПАО "Группа Русагро". Вся информация, содержащаяся в настоящем и любом последующем письме компании группы ПАО "Группа Русагро", является полностью конфиденциальной, и получатель обязуется соблюдать конфиденциальность всех положений настоящего
+ и любого последующего письма компании группы ПАО "Группа Русагро" таким образом и с таким усердием, как получатель соблюдает конфиденциальность собственной конфиденциальной информации. Получатель принимает на себя любые расходы, убытки, требования и/или иски
+ третьих лиц, поданные в отношении компаний группы ПАО "Группа Русагро" в связи с нарушением конфиденциальности получателем указанных требований о конфиденциальности. Сотрудникам Группы Русагро запрещено подтверждение контрагенту любых условий сделки (в том
+ числе объем, цена, условия оплаты, сроки исполнения/поставки и пр.) и/или подтверждение контрагенту факта заключения договора до момента подписания договора генеральным директором юридического лица Группы Русагро или лицом, обладающим достаточными полномочиями
+ на основании доверенности. 
+ This and any subsequent email is drafted and sent from the company of PJSC "Rusagro Group" to a recipient for the information purposes only. This and any subsequent email does not impose any obligation in respect
+ of any company of PJSC "Rusagro Group" including financial obligations or any other, and no provision of this and any subsequent email shall be binding in respect of any company of PJSC "Rusagro Group". Companies of PJSC "Rusagro Group" incur no liability
+ in respect of any provision of this and any subsequent email and specifically highlight that this and any subsequent email shall not constitute any form of an offer or acceptance of any kind under any applicable legislation. No provision of this and any subsequent
+ email can serve as a ground for any judicial proceeding in respect of any company of PJSC "Rusagro Group" in any jurisdiction. This and any subsequent email is addressed directly to the recipient and is not designated for disclosure to any third party. Third
+ parties shall have no rights regarding any provision of this and any subsequent such email. All and any information contained herein and in any subsequent email is confidential and the recipient shall keep all the provisions of this and any subsequent email
+ confidential in such a way and with such a degree of due care as in respect of its own confidential information. The recipient shall bear all and any costs, losses, claims and/or third parties claims filed in respect of any company of PJSC "Rusagro Group"
+ in connection with a recipient’s breach of any above-stated confidentiality provision. Rusagro Group employees are prohibited from confirming to the counterparty any terms of the transaction (including volumes, price, payment terms, execution/delivery dates,
+ etc.) and/or confirming to the counterparty the fact of entering the agreement until the agreement is signed by the CEO of the Rusagro Group legal entity or a person having sufficient authorities based on a power of attorney.
+
+====================================================================================================
+КОНЕЦ ОТЧЁТА
