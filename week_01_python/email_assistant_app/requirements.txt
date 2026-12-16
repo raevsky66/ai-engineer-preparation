@@ -1,0 +1,5 @@
+beautifulsoup4
+exchangelib
+google-genai
+requests
+urllib3

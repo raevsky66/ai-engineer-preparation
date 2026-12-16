@@ -1,0 +1,22 @@
+Лог текущего запуска: C:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant_app\email_debug\logs\email_assistant_20261213_164105.log
+
+Выбор модели для анализа почты:
+1. Ollama - qwen3:8b (локально)
+2. Gemini - gemini-3.8-flash (облако)
+Твой выбор [1]: 
+Выбрана Ollama: qwen3:8b
+Ollama доступна.
+
+Инициализация базы данных...
+
+КРИТИЧЕСКАЯ ОШИБКА:
+TypeError
+'generator' object does not support the context manager protocol
+Traceback (most recent call last):
+  File "C:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant_app\app.py", line 100, in run
+    main()
+  File "C:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant_app\app.py", line 18, in main
+    initialize_database()
+  File "C:\OneDrive\app\ai-engineer-preparation\week_01_python\email_assistant_app\database.py", line 101, in initialize_database
+    with get_db_connection() as connection:
+TypeError: 'generator' object does not support the context manager protocol
