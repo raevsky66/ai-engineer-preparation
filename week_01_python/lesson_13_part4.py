@@ -51,4 +51,4 @@ for i in range(1000):
         print(f"Итерация {i+1}: MSE={mse}, w={w_scaled}, b={b_scaled}")
 predict = X_scaled @ w_scaled + b_scaled
 print("Финальные предсказания:", predict)
-print("Финальный MSE:", np.mean((predict - y_true)**2))
+print("Финальный MSE:", np.mean((predict - y_true)**2)) 
