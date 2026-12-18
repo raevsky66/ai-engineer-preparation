@@ -12,6 +12,7 @@ from .config import (
     DB_PATH,
     DUPLICATE_SIMILARITY_ANY_ACTION,
     DUPLICATE_SIMILARITY_SAME_ACTION,
+    SHORT_REPLY_CHARS,
     INITIAL_LOOKBACK_DAYS,
     OPEN_TASK_STATUSES,
     TASK_ORIGINS,
@@ -955,6 +956,42 @@ def is_duplicate_task(first_title, first_action, second_title, second_action,
     return first_action == second_action and similarity >= same_threshold
 
 
+def _new_text(body):
+    """Текст письма без HTML, цитат предыдущих писем и подписи."""
+    text = re.sub(r"<[^>]+>", " ", body or "")
+    text = re.split(
+        r"(?im)\bс уважением\b|^\s*--|\bfrom:|\bsent:|\bот:|"
+        r"\bотправлено:|\bwrote:|\bпишет:|^>",
+        text,
+        maxsplit=1,
+    )[0]
+    return re.sub(r"\s+", " ", text).strip()
+
+
+_ACK_ONLY = re.compile(
+    r"^(?:(?:ок|окей|ok|okay|хорошо|ладно|спасибо|благодарю|благодарим|"
+    r"принято|принял[аи]?|поняла|понял[аи]?|понятно|ясно|получил[аи]?|"
+    r"увидел[аи]?|добрый день|здравствуйте)[\s.,!;:)\-]*)+$",
+    re.IGNORECASE,
+)
+
+
+def is_substantive(email):
+    """Письмо по существу: не автоответ и не короткое подтверждение.
+
+    Свои письма Дмитрия всегда считаются содержательными.
+    """
+    if is_auto_reply(email):
+        return False
+    if email["direction"] == "sent":
+        return True
+    text = _new_text(email["body"])
+    # Пустым подтверждением считается только короткое письмо, состоящее из
+    # слов вроде «ок», «хорошо», «спасибо», «принято». Короткие ответы по
+    # существу («Готово», «Проверили, всё ок», «Да») остаются содержательными.
+    return not (len(text) <= SHORT_REPLY_CHARS and _ACK_ONLY.match(text))
+
+
 def is_auto_reply(email):
     """Автоответ или служебное письмо (например, регистрация заявки)."""
     sender = (email["sender"] or "").casefold()
@@ -1243,7 +1280,7 @@ def revert_stale_waiting(conversation_key, emails):
         for email in emails
         if email["direction"] != "sent"
         and email["message_date"]
-        and not is_auto_reply(email)
+        and is_substantive(email)
     ]
 
     if not incoming_dates:

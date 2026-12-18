@@ -35,7 +35,13 @@ from datetime import datetime
 from pathlib import Path
 
 from . import analysis
-from .config import DB_PATH, DEFAULT_PROVIDER, OLLAMA_MODEL, STATUS_MODE
+from .config import (
+    ANALYSIS_PROMPT_VERSION,
+    DB_PATH,
+    DEFAULT_PROVIDER,
+    OLLAMA_MODEL,
+    STATUS_MODE,
+)
 from .database import (
     get_db_connection,
     get_emails_for_conversation,
@@ -73,9 +79,16 @@ def normalize_label(raw):
     return "?"
 
 
-def load_labels(path):
+CONFIDENCE_RANK = {"низкая": 0, "средняя": 1, "высокая": 2}
+
+
+def load_labels(path, min_confidence=None):
+    """Читает разметку. Если в файле есть колонка «уверенность» и задан
+    min_confidence (низкая/средняя/высокая), строки с меньшей уверенностью
+    пропускаются."""
     labels = {}
     unknown = []
+    threshold = CONFIDENCE_RANK.get((min_confidence or "").casefold())
     with open(path, encoding="utf-8-sig", newline="") as file:
         # Разделитель определяем по строке заголовка: в тексте писем много
         # запятых, а Excel с русской локалью сохраняет CSV через «;».
@@ -86,6 +99,11 @@ def load_labels(path):
             label = normalize_label(row.get("label"))
             if label is None:
                 continue
+            if threshold is not None:
+                rank = CONFIDENCE_RANK.get(
+                    (row.get("уверенность") or "").strip().casefold())
+                if rank is not None and rank < threshold:
+                    continue
             try:
                 task_id = int(row["task_id"])
             except (KeyError, ValueError):
@@ -206,9 +224,20 @@ def score(labels, predictions):
             "precision": hit / pred_n if pred_n else None,
         }
 
+    # Мягкая оценка: «Проверить» (review) для задач, которые на самом деле
+    # завершены или отменены, считается верным направлением: пользователь
+    # увидит задачу в списке проверки и закроет одним кликом.
+    lenient = sum(
+        1 for i in ids
+        if predictions[i] == labels[i]
+        or (predictions[i] == "review"
+            and labels[i] in ("completed", "cancelled"))
+    )
+
     return {
         "n": len(ids),
         "accuracy": correct / len(ids) if ids else None,
+        "lenient_accuracy": lenient / len(ids) if ids else None,
         "confusion": {t: dict(c) for t, c in confusion.items()},
         "per_class": per_class,
     }
@@ -222,6 +251,7 @@ def format_report(title, result, labels, predictions, details, tasks):
     lines = [f"## {title}", ""]
     lines.append(
         f"Задач в оценке: {result['n']} | точность: {_pct(result['accuracy'])}"
+        f" | с учётом «Проверить»: {_pct(result['lenient_accuracy'])}"
     )
     lines.append("")
     lines.append("Матрица ошибок (строки - как есть на самом деле, "
@@ -277,6 +307,10 @@ def main(argv=None):
     parser.add_argument("--status-prompt", action="append", default=None,
                         help="файл с альтернативной инструкцией статусов; "
                              "можно несколько раз")
+    parser.add_argument("--min-confidence", choices=tuple(CONFIDENCE_RANK),
+                        default=None,
+                        help="отбросить метки с меньшей уверенностью "
+                             "(если в файле есть колонка «уверенность»)")
     parser.add_argument("--repeat", type=int, default=1)
     parser.add_argument("--limit", type=int, default=0,
                         help="взять только первые N размеченных задач")
@@ -285,7 +319,18 @@ def main(argv=None):
     parser.add_argument("--out", default=str(DB_PATH.with_name("eval_reports")))
     args = parser.parse_args(argv)
 
-    labels, unknown = load_labels(args.labels)
+    labels_path = Path(args.labels)
+    if not labels_path.exists():
+        print(f"Файл разметки не найден: {labels_path.resolve()}")
+        print("Укажите путь через --labels или положите файл в эту папку.")
+        return 1
+
+    with open(labels_path, encoding="utf-8-sig", newline="") as file:
+        total_rows = max(0, sum(1 for _ in file) - 1)
+    print(f"Файл разметки: {labels_path.resolve()} (строк данных: "
+          f"{total_rows})")
+
+    labels, unknown = load_labels(args.labels, args.min_confidence)
     for task_id, raw in unknown:
         print(f"Не распознана метка у задачи {task_id}: «{raw}» (пропущена)")
 
@@ -309,7 +354,15 @@ def main(argv=None):
 
     if not status_labels:
         print("Нет задач со статусными метками (active/waiting/completed/"
-              "cancelled). Заполните колонку label.")
+              "cancelled).")
+        if not labels:
+            print("В файле нет ни одной заполненной метки в колонке label. "
+                  "Похоже, это неразмеченная выгрузка label_export. Нужен "
+                  "размеченный файл label_set_labeled.csv: передайте его "
+                  "через --labels \"путь\\label_set_labeled.csv\".")
+        elif args.min_confidence:
+            print(f"Все метки отброшены фильтром --min-confidence "
+                  f"{args.min_confidence}.")
         return 1
 
     sections = []
@@ -323,7 +376,8 @@ def main(argv=None):
         result = score(status_labels, predictions)
         sections.append(format_report(title, result, status_labels,
                                       predictions, {}, tasks))
-        summary.append((title, result["accuracy"], None))
+        summary.append((title, result["accuracy"], None,
+                        result["lenient_accuracy"]))
         print(f"{title}: точность {_pct(result['accuracy'])}")
 
     records = []
@@ -380,7 +434,8 @@ def main(argv=None):
                             + ", ".join(_pct(a) for a in accuracies)
                             + f"; стабильность ответов: {_pct(stability)}"
                         )
-                    summary.append((title, result["accuracy"], elapsed))
+                    summary.append((title, result["accuracy"], elapsed,
+                                    result["lenient_accuracy"]))
                     records.append({
                         "variant": variant,
                         "accuracy": result["accuracy"],
@@ -396,9 +451,10 @@ def main(argv=None):
 
     print("\n" + "=" * 70)
     print("ИТОГ")
-    for title, accuracy, elapsed in summary:
+    for title, accuracy, elapsed, lenient in summary:
         extra = f" | {elapsed / 60:.1f} мин" if elapsed else ""
-        print(f"  {_pct(accuracy)}  {title}{extra}")
+        print(f"  {_pct(accuracy)} (с «Проверить»: {_pct(lenient)})  "
+              f"{title}{extra}")
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -408,15 +464,16 @@ def main(argv=None):
     header = [
         f"# Оценка определения статусов ({stamp})",
         "",
+        f"Версия анализа (код): {ANALYSIS_PROMPT_VERSION}. "
         f"Размечено: {total}, в оценке статусов: {len(status_labels)}. "
         f"Ошибки извлечения (не моя/дубль): {bad}.",
         "",
-        "| вариант | точность | время |",
-        "|---|---|---|",
+        "| вариант | точность | с учётом «Проверить» | время |",
+        "|---|---|---|---|",
     ] + [
-        f"| {t} | {_pct(a)} | "
+        f"| {t} | {_pct(a)} | {_pct(l)} | "
         f"{'' if e is None else f'{e / 60:.1f} мин'} |"
-        for t, a, e in summary
+        for t, a, e, l in summary
     ]
     md_path.write_text("\n\n".join(["\n".join(header)] + sections),
                        encoding="utf-8")

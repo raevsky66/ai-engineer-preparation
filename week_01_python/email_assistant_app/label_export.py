@@ -36,9 +36,14 @@ LABEL_HELP = """Метки для колонки label:
                ответа ещё нет
   completed  - задача выполнена, вопрос закрыт
   cancelled  - задача отменена или потеряла актуальность
-  not_mine   - это не моя задача (ошибка извлечения: чужое действие,
-               рекомендация другим, моя просьба коллегам и т.п.)
+  not_mine   - лишняя задача (ошибка извлечения: чужое действие, совет
+               другим, пересказ уже выполненного и т.п.)
   duplicate  - дубль другой задачи из этого же файла
+
+Задачи вида «Дождаться ... от ...» - это отслеживание ваших просьб другим.
+Если вы действительно просили и ждёте - ставьте waiting (или completed, если
+ответ уже получен). Если такой просьбы не было (письмо просто информирует) -
+ставьте not_mine.
 
 Можно писать и по-русски: активна, жду, выполнена, отменена, не моя, дубль.
 Колонку «подсказка» заполнять не нужно: это лишь догадка по последнему письму.
@@ -62,7 +67,8 @@ def _load_tasks():
     with get_db_connection() as connection:
         return [dict(row) for row in connection.execute("""
             SELECT id, conversation_key, subject, task_title, summary,
-                   action_type, status, source_message_date
+                   action_type, status, source_message_date,
+                   status_evidence_date, status_evidence_quote
             FROM conversation_tasks
             ORDER BY id
         """).fetchall()]
@@ -142,6 +148,9 @@ def build_rows(count, seed):
             "тип_действия": task["action_type"],
             "статус_в_базе": task["status"],
             "подсказка": hint,
+            "основание_статуса": (task["status_evidence_quote"] or "")[:200],
+            "дата_основания": format_date(task["status_evidence_date"])
+            if task["status_evidence_date"] else "",
             "письма (последние 4)": thread,
         })
     return rows
